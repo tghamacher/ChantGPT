@@ -488,3 +488,616 @@ p0015.png: 4 staves, 4 found in the editions (1805 so far)
 p0016.png: 4 staves, 4 found in the editions (1809 so far)
 p0017.png: 6 staves, 6 found in the editions (1815 so far)
 p0018.png: 6 staves, 6 found in the editions (1821 so far)
+p0019.png: 4 staves, 4 found in the editions (1825 so far)
+p0020.png: 5 staves, 5 found in the editions (1830 so far)
+p0021.png: 5 staves, 5 found in the editions (1835 so far)
+p0022.png: 4 staves, 4 found in the editions (1839 so far)
+p0023.png: 4 staves, 4 found in the editions (1843 so far)
+p0024.png: 4 staves, 4 found in the editions (1847 so far)
+p0025.png: 5 staves, 5 found in the editions (1852 so far)
+p0026.png: 4 staves, 4 found in the editions (1856 so far)
+p0027.png: 6 staves, 6 found in the editions (1862 so far)
+p0028.png: 5 staves, 5 found in the editions (1867 so far)
+p0029.png: 6 staves, 6 found in the editions (1873 so far)
+p0030.png: 4 staves, 4 found in the editions (1877 so far)
+p0031.png: 5 staves, 5 found in the editions (1882 so far)
+p0032.png: 4 staves, 4 found in the editions (1886 so far)
+p0033.png: 5 staves, 3 found in the editions (1889 so far)
+p0034.png: 5 staves, 3 found in the editions (1892 so far)
+p0035.png: 6 staves, 5 found in the editions (1897 so far)
+p0036.png: 5 staves, 5 found in the editions (1902 so far)
+p0037.png: 4 staves, 4 found in the editions (1906 so far)
+p0038.png: 6 staves, 6 found in the editions (1912 so far)
+p0039.png: 4 staves, 4 found in the editions (1916 so far)
+p0040.png: 5 staves, 5 found in the editions (1921 so far)
+p0041.png: 4 staves, 4 found in the editions (1925 so far)
+p0042.png: 5 staves, 5 found in the editions (1930 so far)
+p0043.png: 2 staves, 2 found in the editions (1932 so far)
+p0044.png: 3 staves, 2 found in the editions (1934 so far)
+p0045.png: 5 staves, 5 found in the editions (1939 so far)
+p0046.png: 4 staves, 4 found in the editions (1943 so far)
+p0047.png: 4 staves, 4 found in the editions (1947 so far)
+p0048.png: 4 staves, 3 found in the editions (1950 so far)
+p0049.png: 0 staves, 0 found in the editions (1950 so far)
+p0050.png: 0 staves, 0 found in the editions (1950 so far)
+p0051.png: 0 staves, 0 found in the editions (1950 so far)
+p0052.png: 0 staves, 0 found in the editions (1950 so far)
+p0053.png: 0 staves, 0 found in the editions (1950 so far)
+p0054.png: 1 staves, 0 found in the editions (1950 so far)
+p0055.png: 0 staves, 0 found in the editions (1950 so far)
+p0056.png: 0 staves, 0 found in the editions (1950 so far)
+p0057.png: 5 staves, 5 found in the editions (1955 so far)
+p0058.png: 4 staves, 4 found in the editions (1959 so far)
+p0059.png: 0 staves, 0 found in the editions (1959 so far)
+p0060.png: 1 staves, 0 found in the editions (1959 so far)
+p0061.png: 0 staves, 0 found in the editions (1959 so far)
+p0062.png: 0 staves, 0 found in the editions (1959 so far)
+p0063.png: 0 staves, 0 found in the editions (1959 so far)
+p0064.png: 5 staves, 5 found in the editions (1964 so far)
+p0065.png: 4 staves, 4 found in the editions (1968 so far)
+p0066.png: 0 staves, 0 found in the editions (1968 so far)
+p0067.png: 5 staves, 4 found in the editions (1972 so far)
+p0068.png: 5 staves, 4 found in the editions (1976 so far)
+p0069.png: 0 staves, 0 found in the editions (1976 so far)
+p0070.png: 0 staves, 0 found in the editions (1976 so far)
+p0071.png: 0 staves, 0 found in the editions (1976 so far)
+p0072.png: 8 staves, 8 found in the editions (1984 so far)
+p0073.png: 4 staves, 4 found in the editions (1988 so far)
+p0074.png: 0 staves, 0 found in the editions (1988 so far)
+p0075.png: 0 staves, 0 found in the editions (1988 so far)
+p0076.png: 0 staves, 0 found in the editions (1988 so far)
+p0077.png: 0 staves, 0 found in the editions (1988 so far)
+p0078.png: 0 staves, 0 found in the editions (1988 so far)
+p0079.png: 4 staves, 3 found in the editions (1991 so far)
+p0080.png: 6 staves, 5 found in the editions (1996 so far)
+p0081.png: 4 staves, 4 found in the editions (2000 so far)
+p0082.png: 4 staves, 4 found in the editions (2004 so far)
+p0083.png: 5 staves, 5 found in the editions (2009 so far)
+p0084.png: 5 staves, 5 found in the editions (2014 so far)
+p0085.png: 0 staves, 0 found in the editions (2014 so far)
+p0086.png: 3 staves, 2 found in the editions (2016 so far)
+p0087.png: 4 staves, 4 found in the editions (2020 so far)
+p0088.png: 6 staves, 6 found in the editions (2026 so far)
+p0089.png: 4 staves, 4 found in the editions (2030 so far)
+p0090.png: 3 staves, 3 found in the editions (2033 so far)
+p0091.png: 5 staves, 4 found in the editions (2037 so far)
+p0092.png: 0 staves, 0 found in the editions (2037 so far)
+p0093.png: 0 staves, 0 found in the editions (2037 so far)
+p0094.png: 3 staves, 3 found in the editions (2040 so far)
+p0095.png: 4 staves, 3 found in the editions (2043 so far)
+p0096.png: 0 staves, 0 found in the editions (2043 so far)
+p0097.png: 6 staves, 6 found in the editions (2049 so far)
+p0098.png: 2 staves, 2 found in the editions (2051 so far)
+p0099.png: 0 staves, 0 found in the editions (2051 so far)
+p0100.png: 0 staves, 0 found in the editions (2051 so far)
+p0101.png: 0 staves, 0 found in the editions (2051 so far)
+p0102.png: 0 staves, 0 found in the editions (2051 so far)
+p0103.png: 0 staves, 0 found in the editions (2051 so far)
+p0104.png: 0 staves, 0 found in the editions (2051 so far)
+p0105.png: 0 staves, 0 found in the editions (2051 so far)
+p0106.png: 0 staves, 0 found in the editions (2051 so far)
+p0107.png: 0 staves, 0 found in the editions (2051 so far)
+p0108.png: 0 staves, 0 found in the editions (2051 so far)
+p0109.png: 0 staves, 0 found in the editions (2051 so far)
+p0110.png: 0 staves, 0 found in the editions (2051 so far)
+p0111.png: 0 staves, 0 found in the editions (2051 so far)
+p0112.png: 1 staves, 0 found in the editions (2051 so far)
+p0113.png: 4 staves, 4 found in the editions (2055 so far)
+p0114.png: 4 staves, 4 found in the editions (2059 so far)
+p0115.png: 1 staves, 0 found in the editions (2059 so far)
+p0116.png: 1 staves, 0 found in the editions (2059 so far)
+p0117.png: 0 staves, 0 found in the editions (2059 so far)
+p0118.png: 0 staves, 0 found in the editions (2059 so far)
+p0119.png: 0 staves, 0 found in the editions (2059 so far)
+p0120.png: 0 staves, 0 found in the editions (2059 so far)
+p0001.png: 0 staves, 0 found in the editions (2059 so far)
+p0002.png: 0 staves, 0 found in the editions (2059 so far)
+p0003.png: 4 staves, 4 found in the editions (2063 so far)
+p0004.png: 5 staves, 5 found in the editions (2068 so far)
+p0005.png: 6 staves, 6 found in the editions (2074 so far)
+p0006.png: 8 staves, 8 found in the editions (2082 so far)
+p0007.png: 6 staves, 6 found in the editions (2088 so far)
+p0008.png: 7 staves, 7 found in the editions (2095 so far)
+p0009.png: 6 staves, 6 found in the editions (2101 so far)
+p0010.png: 6 staves, 6 found in the editions (2107 so far)
+p0011.png: 6 staves, 6 found in the editions (2113 so far)
+p0012.png: 6 staves, 6 found in the editions (2119 so far)
+p0013.png: 6 staves, 6 found in the editions (2125 so far)
+p0014.png: 6 staves, 6 found in the editions (2131 so far)
+p0015.png: 6 staves, 6 found in the editions (2137 so far)
+p0016.png: 6 staves, 6 found in the editions (2143 so far)
+p0017.png: 6 staves, 6 found in the editions (2149 so far)
+p0018.png: 6 staves, 5 found in the editions (2154 so far)
+p0019.png: 7 staves, 7 found in the editions (2161 so far)
+p0020.png: 6 staves, 4 found in the editions (2165 so far)
+p0021.png: 6 staves, 5 found in the editions (2170 so far)
+p0022.png: 6 staves, 6 found in the editions (2176 so far)
+p0023.png: 5 staves, 5 found in the editions (2181 so far)
+p0024.png: 6 staves, 6 found in the editions (2187 so far)
+p0025.png: 6 staves, 6 found in the editions (2193 so far)
+p0026.png: 6 staves, 6 found in the editions (2199 so far)
+p0027.png: 5 staves, 5 found in the editions (2204 so far)
+p0028.png: 5 staves, 5 found in the editions (2209 so far)
+p0029.png: 5 staves, 5 found in the editions (2214 so far)
+p0030.png: 5 staves, 5 found in the editions (2219 so far)
+p0031.png: 7 staves, 7 found in the editions (2226 so far)
+p0032.png: 6 staves, 6 found in the editions (2232 so far)
+p0033.png: 6 staves, 6 found in the editions (2238 so far)
+p0034.png: 4 staves, 4 found in the editions (2242 so far)
+p0035.png: 5 staves, 5 found in the editions (2247 so far)
+p0036.png: 0 staves, 0 found in the editions (2247 so far)
+p0037.png: 0 staves, 0 found in the editions (2247 so far)
+p0038.png: 0 staves, 0 found in the editions (2247 so far)
+p0039.png: 9 staves, 9 found in the editions (2256 so far)
+p0040.png: 4 staves, 4 found in the editions (2260 so far)
+p0041.png: 6 staves, 6 found in the editions (2266 so far)
+p0042.png: 7 staves, 7 found in the editions (2273 so far)
+p0043.png: 8 staves, 8 found in the editions (2281 so far)
+p0044.png: 8 staves, 8 found in the editions (2289 so far)
+p0045.png: 5 staves, 5 found in the editions (2294 so far)
+p0046.png: 5 staves, 5 found in the editions (2299 so far)
+p0047.png: 5 staves, 5 found in the editions (2304 so far)
+p0048.png: 8 staves, 8 found in the editions (2312 so far)
+p0049.png: 5 staves, 5 found in the editions (2317 so far)
+p0050.png: 6 staves, 6 found in the editions (2323 so far)
+p0051.png: 4 staves, 4 found in the editions (2327 so far)
+p0052.png: 6 staves, 6 found in the editions (2333 so far)
+p0053.png: 6 staves, 6 found in the editions (2339 so far)
+p0054.png: 5 staves, 4 found in the editions (2343 so far)
+p0055.png: 5 staves, 4 found in the editions (2347 so far)
+p0056.png: 6 staves, 4 found in the editions (2351 so far)
+p0057.png: 5 staves, 4 found in the editions (2355 so far)
+p0058.png: 8 staves, 8 found in the editions (2363 so far)
+p0059.png: 6 staves, 6 found in the editions (2369 so far)
+p0060.png: 5 staves, 5 found in the editions (2374 so far)
+p0061.png: 6 staves, 6 found in the editions (2380 so far)
+p0062.png: 4 staves, 4 found in the editions (2384 so far)
+p0063.png: 2 staves, 2 found in the editions (2386 so far)
+p0064.png: 3 staves, 3 found in the editions (2389 so far)
+p0065.png: 5 staves, 4 found in the editions (2393 so far)
+p0066.png: 8 staves, 8 found in the editions (2401 so far)
+p0067.png: 4 staves, 4 found in the editions (2405 so far)
+p0068.png: 5 staves, 5 found in the editions (2410 so far)
+p0069.png: 5 staves, 5 found in the editions (2415 so far)
+p0070.png: 2 staves, 2 found in the editions (2417 so far)
+p0071.png: 6 staves, 6 found in the editions (2423 so far)
+p0072.png: 0 staves, 0 found in the editions (2423 so far)
+p0073.png: 0 staves, 0 found in the editions (2423 so far)
+p0074.png: 0 staves, 0 found in the editions (2423 so far)
+p0075.png: 0 staves, 0 found in the editions (2423 so far)
+p0076.png: 0 staves, 0 found in the editions (2423 so far)
+p0077.png: 1 staves, 1 found in the editions (2424 so far)
+p0078.png: 0 staves, 0 found in the editions (2424 so far)
+p0079.png: 3 staves, 3 found in the editions (2427 so far)
+p0080.png: 0 staves, 0 found in the editions (2427 so far)
+p0081.png: 2 staves, 2 found in the editions (2429 so far)
+p0082.png: 4 staves, 3 found in the editions (2432 so far)
+p0083.png: 3 staves, 3 found in the editions (2435 so far)
+p0084.png: 2 staves, 2 found in the editions (2437 so far)
+p0085.png: 3 staves, 3 found in the editions (2440 so far)
+p0086.png: 4 staves, 4 found in the editions (2444 so far)
+p0087.png: 3 staves, 3 found in the editions (2447 so far)
+p0088.png: 3 staves, 3 found in the editions (2450 so far)
+p0089.png: 3 staves, 3 found in the editions (2453 so far)
+p0090.png: 3 staves, 3 found in the editions (2456 so far)
+p0091.png: 3 staves, 3 found in the editions (2459 so far)
+p0092.png: 2 staves, 2 found in the editions (2461 so far)
+p0093.png: 0 staves, 0 found in the editions (2461 so far)
+p0094.png: 7 staves, 6 found in the editions (2467 so far)
+p0095.png: 2 staves, 1 found in the editions (2468 so far)
+p0096.png: 1 staves, 1 found in the editions (2469 so far)
+p0097.png: 0 staves, 0 found in the editions (2469 so far)
+p0098.png: 0 staves, 0 found in the editions (2469 so far)
+p0099.png: 5 staves, 4 found in the editions (2473 so far)
+p0100.png: 6 staves, 5 found in the editions (2478 so far)
+p0101.png: 7 staves, 7 found in the editions (2485 so far)
+p0102.png: 5 staves, 4 found in the editions (2489 so far)
+p0103.png: 5 staves, 5 found in the editions (2494 so far)
+p0104.png: 5 staves, 5 found in the editions (2499 so far)
+p0105.png: 4 staves, 4 found in the editions (2503 so far)
+p0106.png: 3 staves, 3 found in the editions (2506 so far)
+p0107.png: 7 staves, 7 found in the editions (2513 so far)
+p0108.png: 4 staves, 4 found in the editions (2517 so far)
+p0109.png: 4 staves, 4 found in the editions (2521 so far)
+p0110.png: 5 staves, 5 found in the editions (2526 so far)
+p0111.png: 6 staves, 6 found in the editions (2532 so far)
+p0112.png: 5 staves, 5 found in the editions (2537 so far)
+p0113.png: 6 staves, 6 found in the editions (2543 so far)
+p0114.png: 5 staves, 5 found in the editions (2548 so far)
+p0115.png: 6 staves, 5 found in the editions (2553 so far)
+p0116.png: 5 staves, 4 found in the editions (2557 so far)
+p0117.png: 6 staves, 3 found in the editions (2560 so far)
+p0118.png: 5 staves, 5 found in the editions (2565 so far)
+p0119.png: 5 staves, 5 found in the editions (2570 so far)
+p0120.png: 5 staves, 5 found in the editions (2575 so far)
+p0121.png: 6 staves, 6 found in the editions (2581 so far)
+p0122.png: 4 staves, 4 found in the editions (2585 so far)
+p0123.png: 5 staves, 5 found in the editions (2590 so far)
+p0124.png: 4 staves, 4 found in the editions (2594 so far)
+p0125.png: 7 staves, 7 found in the editions (2601 so far)
+p0126.png: 5 staves, 5 found in the editions (2606 so far)
+p0127.png: 6 staves, 6 found in the editions (2612 so far)
+p0128.png: 6 staves, 6 found in the editions (2618 so far)
+p0129.png: 6 staves, 6 found in the editions (2624 so far)
+p0130.png: 5 staves, 5 found in the editions (2629 so far)
+p0131.png: 4 staves, 4 found in the editions (2633 so far)
+p0132.png: 0 staves, 0 found in the editions (2633 so far)
+Jos0301a-Missa_Ave_maris_stella-Kyrie: 30 staves; the source's values the edition's; at the edition's pitch
+Jos0301b-Missa_Ave_maris_stella-Gloria: 54 staves; the source's values the edition's; at the edition's pitch
+Jos0301c-Missa_Ave_maris_stella-Credo: 101 staves; the source's values the edition's; at the edition's pitch
+Jos0301d-Missa_Ave_maris_stella-Sanctus: 57 staves; the source's values the edition's; at the edition's pitch
+Jos0301e-Missa_Ave_maris_stella-Agnus: 46 staves; the source's values the edition's; at the edition's pitch
+Jos0302a-Missa_Da_pacem-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0302a-Missa_Da_pacem-Kyrie: only 0 of 3 staves in time with it: left out
+Jos0302b-Missa_Da_pacem-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0302b-Missa_Da_pacem-Gloria: only 0 of 4 staves in time with it: left out
+Jos0302c-Missa_Da_pacem-Credo: 16 staves; the source's values the edition's; at the edition's pitch
+Jos0302c-Missa_Da_pacem-Credo: only 1 of 15 staves in time with it: left out
+Jos0302d-Missa_Da_pacem-Sanctus: 14 staves; the source's values the edition's; at the edition's pitch
+Jos0302d-Missa_Da_pacem-Sanctus: only 1 of 13 staves in time with it: left out
+Jos0302e-Missa_Da_pacem-Agnus: 8 staves; the source's values the edition's; at the edition's pitch
+Jos0302e-Missa_Da_pacem-Agnus: only 0 of 8 staves in time with it: left out
+Jos0303a-Missa_De_beata_virgine-Kyrie: 17 staves; the source's values the edition's; at the edition's pitch
+Jos0303b-Missa_De_beata_virgine-Gloria: 31 staves; the source's values the edition's; at the edition's pitch
+Jos0303c-Missa_De_beata_virgine-Credo: 30 staves; the source's values the edition's; at the edition's pitch
+Jos0303d-Missa_De_beata_virgine-Sanctus: 26 staves; the source's values the edition's; at the edition's pitch
+Jos0303e-Missa_De_beata_virgine-Agnus: 18 staves; the source's values the edition's; at the edition's pitch
+Jos0304b-Missa_Cum_iocunditate-Gloria: 2 staves: too few to trust, left out
+Jos0304c-Missa_Cum_iocunditate-Credo: 9 staves; the source's values the edition's; at the edition's pitch
+Jos0304c-Missa_Cum_iocunditate-Credo: only 2 of 9 staves in time with it: left out
+Jos0304d-Missa_Cum_iocunditate-Sanctus: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0304d-Missa_Cum_iocunditate-Sanctus: only 0 of 5 staves in time with it: left out
+Jos0304e-Missa_Cum_iocunditate-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0304e-Missa_Cum_iocunditate-Agnus: only 0 of 5 staves in time with it: left out
+Jos0401a-Missa_Ferialis-Kyrie: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0401a-Missa_Ferialis-Kyrie: only 0 of 5 staves in time with it: left out
+Jos0401d-Missa_Ferialis-Sanctus: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0401d-Missa_Ferialis-Sanctus: only 0 of 6 staves in time with it: left out
+Jos0401e-Missa_Ferialis-Agnus: 2 staves: too few to trust, left out
+Jos0402a-Missa_Gaudeamus-Kyrie: 10 staves; the source's values the edition's; at the edition's pitch
+Jos0402a-Missa_Gaudeamus-Kyrie: only 2 of 7 staves in time with it: left out
+Jos0402b-Missa_Gaudeamus-Gloria: 10 staves; the source's values the edition's; at the edition's pitch
+Jos0402c-Missa_Gaudeamus-Credo: 27 staves; the source's values the edition's; at the edition's pitch
+Jos0402d-Missa_Gaudeamus-Sanctus: 17 staves; the source's values the edition's; at the edition's pitch
+Jos0402e-Missa_Gaudeamus-Agnus: 21 staves; the source's values the edition's; at the edition's pitch
+Jos0403a-Missa_Pange_lingua-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0403a-Missa_Pange_lingua-Kyrie: only 0 of 2 staves in time with it: left out
+Jos0403b-Missa_Pange_lingua-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0403b-Missa_Pange_lingua-Gloria: only 0 of 3 staves in time with it: left out
+Jos0403c-Missa_Pange_lingua-Credo: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0403c-Missa_Pange_lingua-Credo: only 0 of 6 staves in time with it: left out
+Jos0403d-Missa_Pange_lingua-Sanctus: 11 staves; the source's values the edition's; at the edition's pitch
+Jos0403d-Missa_Pange_lingua-Sanctus: only 0 of 9 staves in time with it: left out
+Jos0403e-Missa_Pange_lingua-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0403e-Missa_Pange_lingua-Agnus: only 0 of 5 staves in time with it: left out
+Jos0404a-Missa_Pro_Defunctis-Introit: 2 staves: too few to trust, left out
+Jos0404b-Missa_Pro_Defunctis-Kyrie: 1 staves: too few to trust, left out
+Jos0404c-Missa_Pro_Defunctis-Gradual: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0404c-Missa_Pro_Defunctis-Gradual: only 0 of 5 staves in time with it: left out
+Jos0404d-Missa_Pro_Defunctis-Offertory: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0404d-Missa_Pro_Defunctis-Offertory: only 1 of 4 staves in time with it: left out
+Jos0404e-Missa_Pro_Defunctis-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0404e-Missa_Pro_Defunctis-Sanctus: only 0 of 3 staves in time with it: left out
+Jos0404f-Missa_Pro_Defunctis-Agnus: 2 staves: too few to trust, left out
+Jos0405b-Missa_Sub_tuum_presidium-Gloria: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0405b-Missa_Sub_tuum_presidium-Gloria: only 0 of 5 staves in time with it: left out
+Jos0405c-Missa_Sub_tuum_presidium-Credo: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0405c-Missa_Sub_tuum_presidium-Credo: only 0 of 6 staves in time with it: left out
+Jos0405d-Missa_Sub_tuum_presidium-Sanctus: 8 staves; the source's values the edition's; at the edition's pitch
+Jos0405d-Missa_Sub_tuum_presidium-Sanctus: only 0 of 7 staves in time with it: left out
+Jos0406a-Missa_Veni_sancte_spiritus-Kyrie: 2 staves: too few to trust, left out
+Jos0406b-Missa_Veni_sancte_spiritus-Gloria: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0406b-Missa_Veni_sancte_spiritus-Gloria: only 0 of 6 staves in time with it: left out
+Jos0406c-Missa_Veni_sancte_spiritus-Credo: 13 staves; the source's values the edition's; at the edition's pitch
+Jos0406c-Missa_Veni_sancte_spiritus-Credo: only 1 of 13 staves in time with it: left out
+Jos0406d-Missa_Veni_sancte_spiritus-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0406d-Missa_Veni_sancte_spiritus-Sanctus: only 0 of 3 staves in time with it: left out
+Jos0406e-Missa_Veni_sancte_spiritus-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0406e-Missa_Veni_sancte_spiritus-Agnus: only 0 of 3 staves in time with it: left out
+Jos0501a-Missa_Lami_Baudichon-Kyrie: 15 staves; the source's values the edition's; at the edition's pitch
+Jos0501b-Missa_Lami_Baudichon-Gloria: 41 staves; the source's values the edition's; at the edition's pitch
+Jos0501c-Missa_Lami_Baudichon-Credo: 72 staves; the source's values the edition's; at the edition's pitch
+Jos0502a-Missa_Une_mousse_de_Biscaye-Kyrie: 37 staves; the source's values the edition's; at the edition's pitch
+Jos0502b-Missa_Une_mousse_de_Biscaye-Gloria: 70 staves; the source's values the edition's; at the edition's pitch
+Jos0502c-Missa_Une_mousse_de_Biscaye-Credo: 79 staves; the source's values the edition's; at the edition's pitch
+Jos0601a-Missa_Lhomme_arme_quarti_toni-Kyrie: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0601a-Missa_Lhomme_arme_quarti_toni-Kyrie: only 0 of 3 staves in time with it: left out
+Jos0601d-Missa_Lhomme_arme_quarti_toni-Sanctus: 10 staves; the source's values the edition's; at the edition's pitch
+Jos0601d-Missa_Lhomme_arme_quarti_toni-Sanctus: only 0 of 10 staves in time with it: left out
+Jos0601e-Missa_Lhomme_arme_quarti_toni-Agnus: 1 staves: too few to trust, left out
+Jos0602a-Missa_Lhomme_arme_sexti_toni-Kyrie: 8 staves; the source's values the edition's; at the edition's pitch
+Jos0602a-Missa_Lhomme_arme_sexti_toni-Kyrie: only 1 of 7 staves in time with it: left out
+Jos0602b-Missa_Lhomme_arme_sexti_toni-Gloria: 13 staves; the source's values the edition's; at the edition's pitch
+Jos0602c-Missa_Lhomme_arme_sexti_toni-Credo: 19 staves; the source's values the edition's; at the edition's pitch
+Jos0602d-Missa_Lhomme_arme_sexti_toni-Sanctus: 15 staves; the source's values the edition's; at the edition's pitch
+Jos0602e-Missa_Lhomme_arme_sexti_toni-Agnus: 16 staves; the source's values the edition's; at the edition's pitch
+Jos0603a-Missa_Lhomme_arme_super_voces_musicales-Kyrie: 10 staves; the source's values the edition's; at the edition's pitch
+Jos0603b-Missa_Lhomme_arme_super_voces_musicales-Gloria: 30 staves; the source's values the edition's; at the edition's pitch
+Jos0603c-Missa_Lhomme_arme_super_voces_musicales-Credo: 24 staves; the source's values the edition's; at the edition's pitch
+Jos0603d-Missa_Lhomme_arme_super_voces_musicales-Sanctus: 20 staves; the source's values the edition's; at the edition's pitch
+Jos0603d-Missa_Lhomme_arme_super_voces_musicales-Sanctus: only 2 of 13 staves in time with it: left out
+Jos0603e-Missa_Lhomme_arme_super_voces_musicales-Agnus: 15 staves; the source's values the edition's; at the edition's pitch
+Jos0701a-Missa_Allez_regretz_I-Kyrie: 2 staves: too few to trust, left out
+Jos0701b-Missa_Allez_regretz_I-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0701b-Missa_Allez_regretz_I-Gloria: only 0 of 4 staves in time with it: left out
+Jos0701c-Missa_Allez_regretz_I-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0701c-Missa_Allez_regretz_I-Credo: only 0 of 4 staves in time with it: left out
+Jos0701d-Missa_Allez_regretz_I-Sanctus: 7 staves; the source's values the edition's; at the edition's pitch
+Jos0701d-Missa_Allez_regretz_I-Sanctus: only 0 of 7 staves in time with it: left out
+Jos0702a-Missa_Allez_regretz_II-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0702a-Missa_Allez_regretz_II-Kyrie: only 0 of 2 staves in time with it: left out
+Jos0702b-Missa_Allez_regrets_II-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0702b-Missa_Allez_regrets_II-Gloria: only 0 of 4 staves in time with it: left out
+Jos0702c-Missa_Allez_regretz_II-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0702c-Missa_Allez_regretz_II-Credo: only 0 of 3 staves in time with it: left out
+Jos0702e-Missa_Allez_regretz_II-Agnus: 1 staves: too few to trust, left out
+Jos0703a-Missa_Dung_aultre_amer-Kyrie: 15 staves; the source's values the edition's; at the edition's pitch
+Jos0703b-Missa_Dung_aultre_amer-Gloria: 33 staves; the source's values the edition's; at the edition's pitch
+Jos0703c-Missa_Dung_aultre_amer-Credo: 56 staves; the source's values the edition's; at the edition's pitch
+Jos0703c.b-Missa_Dung_aultre_amer-Credo--Jena_31: 2 staves: too few to trust, left out
+Jos0703d-Missa_Dung_aultre_amer-Sanctus: 39 staves; the source's values the edition's; at the edition's pitch
+Jos0703e-Missa_Dung_aultre_amer-Agnus: 13 staves; the source's values the edition's; at the edition's pitch
+Jos0801a-Missa_Faisant_regretz-Kyrie: 14 staves; the source's values the edition's; at the edition's pitch
+Jos0801b-Missa_Faisant_regretz-Gloria: 25 staves; the source's values the edition's; at the edition's pitch
+Jos0801c-Missa_Faisant_regretz-Credo: 34 staves; the source's values the edition's; at the edition's pitch
+Jos0801d-Missa_Faisant_regretz-Sanctus: 24 staves; the source's values the edition's; at the edition's pitch
+Jos0801e-Missa_Faisant_regretz-Agnus: 15 staves; the source's values the edition's; at the edition's pitch
+Jos0802b-Missa_Fortuna_desperata-Gloria: 20 staves; the source's values the edition's; at the edition's pitch
+Jos0802d-Missa_Fortuna_desperata-Sanctus: 14 staves; the source's values the edition's; at the edition's pitch
+Jos0802e-Missa_Fortuna_desperata-Agnus: 9 staves; the source's values the edition's; at the edition's pitch
+Jos0901a-Missa_Malheur_me_bat-Kyrie: 46 staves; the source's values the edition's; at the edition's pitch
+Jos0901b-Missa_Malheur_me_bat-Gloria: 57 staves; the source's values the edition's; at the edition's pitch
+Jos0901c-Missa_Malheur_me_bat-Credo: 93 staves; the source's values the edition's; at the edition's pitch
+Jos0901d-Missa_Malheur_me_bat-Sanctus: 88 staves; the source's values the edition's; at the edition's pitch
+Jos0901e-Missa_Malheur_me_bat-Agnus: 68 staves; the source's values the edition's; at the edition's pitch
+Jos0902a-Missa_Mon_seul_plaisir-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0902a-Missa_Mon_seul_plaisir-Kyrie: only 0 of 2 staves in time with it: left out
+Jos0902c-Missa_Mon_seul_plaisir-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0902c-Missa_Mon_seul_plaisir-Credo: only 0 of 5 staves in time with it: left out
+Jos0902d-Missa_Mon_seul_plaisir-Sanctus: 2 staves: too few to trust, left out
+Jos0902e-Missa_Mon_seul_plaisir-Agnus: 1 staves: too few to trust, left out
+Jos0903a-Missa_Di_dadi-Kyrie: 13 staves; the source's values the edition's; at the edition's pitch
+Jos0903d-Missa_Di_dadi-Sanctus: 38 staves; the source's values the edition's; at the edition's pitch
+Jos0903e-Missa_Di_dadi-Agnus: 33 staves; the source's values the edition's; at the edition's pitch
+Jos0904c-Missa_Rosina-Credo: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0904c-Missa_Rosina-Credo: only 0 of 6 staves in time with it: left out
+Jos1001a-Missa_Mater_patris-Kyrie: 10 staves; the source's values the edition's; at the edition's pitch
+Jos1001b-Missa_Mater_patris-Gloria: 15 staves; the source's values the edition's; at the edition's pitch
+Jos1001c-Missa_Mater_patris-Credo: 26 staves; the source's values the edition's; at the edition's pitch
+Jos1001d-Missa_Mater_patris-Sanctus: 33 staves; the source's values the edition's; at the edition's pitch
+Jos1001e-Missa_Mater_patris-Agnus: 21 staves; the source's values the edition's; at the edition's pitch
+Jos1002a-Missa_Missus_est_Gabriel_Angelus-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1002a-Missa_Missus_est_Gabriel_Angelus-Kyrie: only 0 of 3 staves in time with it: left out
+Jos1002b-Missa_Missus_est_Gabriel_Angelus-Gloria: 9 staves; the source's values the edition's; at the edition's pitch
+Jos1002b-Missa_Missus_est_Gabriel_Angelus-Gloria: only 0 of 9 staves in time with it: left out
+Jos1002c-Missa_Missus_est_Gabriel_Angelus-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1002c-Missa_Missus_est_Gabriel_Angelus-Credo: only 0 of 3 staves in time with it: left out
+Jos1002d-Missa_Missus_est_Gabriel_Angelus-Sanctus: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1002d-Missa_Missus_est_Gabriel_Angelus-Sanctus: only 0 of 5 staves in time with it: left out
+Jos1002e-Missa_Missus_est_Gabriel_Angelus-Agnus: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1002e-Missa_Missus_est_Gabriel_Angelus-Agnus: only 0 of 4 staves in time with it: left out
+Jos1003a-Missa_Quem_dicunt_homines-Kyrie: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1003a-Missa_Quem_dicunt_homines-Kyrie: only 0 of 4 staves in time with it: left out
+Jos1003b-Missa_Quem_dicunt_homines-Gloria: 1 staves: too few to trust, left out
+Jos1003c-Missa_Quem_dicunt_homines-Credo: 11 staves; the source's values the edition's; at the edition's pitch
+Jos1003c-Missa_Quem_dicunt_homines-Credo: only 0 of 11 staves in time with it: left out
+Jos1003d-Missa_Quem_dicunt_homines-Sanctus: 7 staves; the source's values the edition's; at the edition's pitch
+Jos1003d-Missa_Quem_dicunt_homines-Sanctus: only 0 of 7 staves in time with it: left out
+Jos1003e-Missa_Quem_dicunt_homines-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1003e-Missa_Quem_dicunt_homines-Agnus: only 0 of 5 staves in time with it: left out
+Jos1101a-Missa_Hercules_dux_Ferrarie-Kyrie: 27 staves; the source's values the edition's; at the edition's pitch
+Jos1101b-Missa_Hercules_dux_Ferrarie-Gloria: 46 staves; the source's values the edition's; at the edition's pitch
+Jos1101c-Missa_Hercules_dux_Ferrarie-Credo: 88 staves; the source's values the edition's; at the edition's pitch
+Jos1101d-Missa_Hercules_dux_Ferrarie-Sanctus: 40 staves; the source's values the edition's; at the edition's pitch
+Jos1101e-Missa_Hercules_dux_Ferrarie-Agnus: 53 staves; the source's values the edition's; at the edition's pitch
+Jos1102a-Missa_La_sol_fa_re_mi-Kyrie: 12 staves; the source's values the edition's; at the edition's pitch
+Jos1102b-Missa_La_sol_fa_re_mi-Gloria: 16 staves; the source's values the edition's; at the edition's pitch
+Jos1102c-Missa_La_sol_fa_re_mi-Credo: 22 staves; the source's values the edition's; at the edition's pitch
+Jos1102d-Missa_La_sol_fa_re_mi-Sanctus: 14 staves; the source's values the edition's; at the edition's pitch
+Jos1102e-Missa_La_sol_fa_re_mi-Agnus: 10 staves; the source's values the edition's; at the edition's pitch
+Jos1201a-Missa_Ad_fugam-Kyrie: 9 staves; the source's values the edition's; at the edition's pitch
+Jos1201b-Missa_Ad_fugam-Gloria: 13 staves; the source's values the edition's; at the edition's pitch
+Jos1201c-Missa_Ad_fugam-Credo: 31 staves; the source's values the edition's; at the edition's pitch
+Jos1201d.a-Missa_Ad_fugam-Sanctus-version_I: 23 staves; the source's values the edition's; at the edition's pitch
+Jos1201d.b-Missa_Ad_fugam-Sanctus-version_II: 6 staves; the source's values the edition's; at the edition's pitch
+Jos1201d.b-Missa_Ad_fugam-Sanctus-version_II: only 0 of 3 staves in time with it: left out
+Jos1201e.b-Missa_Ad_fugam-Agnus-version_II: 1 staves: too few to trust, left out
+Jos1202a-Missa_Sine_nomine-Kyrie: 11 staves; the source's values the edition's; at the edition's pitch
+Jos1202b-Missa_Sine_nomine-Gloria: 20 staves; the source's values the edition's; at the edition's pitch
+Jos1202c-Missa_Sine_nomine-Credo: 29 staves; the source's values the edition's; at the edition's pitch
+Jos1202d-Missa_Sine_nomine-Sanctus: 14 staves; the source's values the edition's; at the edition's pitch
+Jos1202e-Missa_Sine_nomine-Agnus: 17 staves; the source's values the edition's; at the edition's pitch
+Jos9901b-Missa_Mi_mi-Gloria: 2 staves: too few to trust, left out
+Jos9901c-Missa_Mi_mi-Credo: 7 staves; the source's values the edition's; at the edition's pitch
+Jos9901c-Missa_Mi_mi-Credo: only 0 of 7 staves in time with it: left out
+Jos9901d-Missa_Mi_mi-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Jos9901d-Missa_Mi_mi-Sanctus: only 0 of 4 staves in time with it: left out
+Jos9901e-Missa_Mi_mi-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos9901e-Missa_Mi_mi-Agnus: only 0 of 3 staves in time with it: left out
+1013 staves labelled, of 2633 found in the editions, on 700 pages -> training/data/petrucci4
+
+$ edition.py pair --editions training/data/jrpscores/*/*.krn --scans training/data/scans/petrucci --skip josquin|miss --model training/data/m0086/best.pt --print --at-pitch --out training/data/petrucci4odh
+1276 editions, 5013 voices, 1120034 notes
+p0001.png: 0 staves, 0 found in the editions (0 so far)
+p0002.png: 0 staves, 0 found in the editions (0 so far)
+p0003.png: 0 staves, 0 found in the editions (0 so far)
+p0004.png: 3 staves, 0 found in the editions (0 so far)
+p0005.png: 0 staves, 0 found in the editions (0 so far)
+p0006.png: 0 staves, 0 found in the editions (0 so far)
+p0007.png: 1 staves, 0 found in the editions (0 so far)
+p0008.png: 0 staves, 0 found in the editions (0 so far)
+p0009.png: 0 staves, 0 found in the editions (0 so far)
+p0010.png: 0 staves, 0 found in the editions (0 so far)
+p0011.png: 6 staves, 6 found in the editions (6 so far)
+p0012.png: 5 staves, 5 found in the editions (11 so far)
+p0013.png: 6 staves, 5 found in the editions (16 so far)
+p0014.png: 5 staves, 5 found in the editions (21 so far)
+p0015.png: 5 staves, 5 found in the editions (26 so far)
+p0016.png: 4 staves, 4 found in the editions (30 so far)
+p0017.png: 6 staves, 6 found in the editions (36 so far)
+p0018.png: 5 staves, 5 found in the editions (41 so far)
+p0019.png: 7 staves, 7 found in the editions (48 so far)
+p0020.png: 4 staves, 4 found in the editions (52 so far)
+p0021.png: 4 staves, 4 found in the editions (56 so far)
+p0022.png: 2 staves, 2 found in the editions (58 so far)
+p0023.png: 4 staves, 4 found in the editions (62 so far)
+p0024.png: 4 staves, 4 found in the editions (66 so far)
+p0025.png: 5 staves, 4 found in the editions (70 so far)
+p0026.png: 4 staves, 4 found in the editions (74 so far)
+p0027.png: 4 staves, 4 found in the editions (78 so far)
+p0028.png: 4 staves, 4 found in the editions (82 so far)
+p0029.png: 4 staves, 4 found in the editions (86 so far)
+p0030.png: 3 staves, 2 found in the editions (88 so far)
+p0031.png: 4 staves, 4 found in the editions (92 so far)
+p0032.png: 0 staves, 0 found in the editions (92 so far)
+p0033.png: 6 staves, 6 found in the editions (98 so far)
+p0034.png: 5 staves, 5 found in the editions (103 so far)
+p0035.png: 4 staves, 4 found in the editions (107 so far)
+p0036.png: 4 staves, 4 found in the editions (111 so far)
+p0037.png: 4 staves, 4 found in the editions (115 so far)
+p0038.png: 4 staves, 3 found in the editions (118 so far)
+p0039.png: 5 staves, 5 found in the editions (123 so far)
+p0040.png: 4 staves, 4 found in the editions (127 so far)
+p0041.png: 4 staves, 3 found in the editions (130 so far)
+p0042.png: 3 staves, 2 found in the editions (132 so far)
+p0043.png: 6 staves, 6 found in the editions (138 so far)
+p0044.png: 5 staves, 5 found in the editions (143 so far)
+p0045.png: 6 staves, 6 found in the editions (149 so far)
+p0046.png: 6 staves, 6 found in the editions (155 so far)
+p0047.png: 4 staves, 4 found in the editions (159 so far)
+p0048.png: 3 staves, 2 found in the editions (161 so far)
+p0049.png: 5 staves, 5 found in the editions (166 so far)
+p0050.png: 4 staves, 3 found in the editions (169 so far)
+p0051.png: 4 staves, 4 found in the editions (173 so far)
+p0052.png: 3 staves, 3 found in the editions (176 so far)
+p0053.png: 5 staves, 5 found in the editions (181 so far)
+p0054.png: 3 staves, 3 found in the editions (184 so far)
+p0055.png: 4 staves, 4 found in the editions (188 so far)
+p0056.png: 3 staves, 3 found in the editions (191 so far)
+p0057.png: 6 staves, 6 found in the editions (197 so far)
+p0058.png: 3 staves, 3 found in the editions (200 so far)
+p0059.png: 6 staves, 6 found in the editions (206 so far)
+p0060.png: 4 staves, 4 found in the editions (210 so far)
+p0061.png: 5 staves, 4 found in the editions (214 so far)
+p0062.png: 4 staves, 4 found in the editions (218 so far)
+p0063.png: 5 staves, 5 found in the editions (223 so far)
+p0064.png: 4 staves, 4 found in the editions (227 so far)
+p0065.png: 5 staves, 5 found in the editions (232 so far)
+p0066.png: 4 staves, 4 found in the editions (236 so far)
+p0067.png: 5 staves, 4 found in the editions (240 so far)
+p0068.png: 4 staves, 4 found in the editions (244 so far)
+p0069.png: 5 staves, 5 found in the editions (249 so far)
+p0070.png: 4 staves, 3 found in the editions (252 so far)
+p0071.png: 5 staves, 5 found in the editions (257 so far)
+p0072.png: 4 staves, 4 found in the editions (261 so far)
+p0073.png: 6 staves, 6 found in the editions (267 so far)
+p0074.png: 5 staves, 5 found in the editions (272 so far)
+p0075.png: 4 staves, 4 found in the editions (276 so far)
+p0076.png: 3 staves, 3 found in the editions (279 so far)
+p0077.png: 4 staves, 4 found in the editions (283 so far)
+p0078.png: 2 staves, 2 found in the editions (285 so far)
+p0079.png: 4 staves, 4 found in the editions (289 so far)
+p0080.png: 4 staves, 4 found in the editions (293 so far)
+p0081.png: 4 staves, 3 found in the editions (296 so far)
+p0082.png: 2 staves, 2 found in the editions (298 so far)
+p0083.png: 3 staves, 2 found in the editions (300 so far)
+p0084.png: 2 staves, 2 found in the editions (302 so far)
+p0085.png: 4 staves, 4 found in the editions (306 so far)
+p0086.png: 4 staves, 4 found in the editions (310 so far)
+p0087.png: 5 staves, 5 found in the editions (315 so far)
+p0088.png: 3 staves, 3 found in the editions (318 so far)
+p0089.png: 5 staves, 5 found in the editions (323 so far)
+p0090.png: 4 staves, 3 found in the editions (326 so far)
+p0091.png: 5 staves, 5 found in the editions (331 so far)
+p0092.png: 5 staves, 5 found in the editions (336 so far)
+p0093.png: 6 staves, 6 found in the editions (342 so far)
+p0094.png: 6 staves, 5 found in the editions (347 so far)
+p0095.png: 5 staves, 5 found in the editions (352 so far)
+p0096.png: 4 staves, 4 found in the editions (356 so far)
+p0097.png: 7 staves, 7 found in the editions (363 so far)
+p0098.png: 4 staves, 4 found in the editions (367 so far)
+p0099.png: 4 staves, 4 found in the editions (371 so far)
+p0100.png: 4 staves, 4 found in the editions (375 so far)
+p0101.png: 5 staves, 5 found in the editions (380 so far)
+p0102.png: 4 staves, 3 found in the editions (383 so far)
+p0103.png: 4 staves, 3 found in the editions (386 so far)
+p0104.png: 2 staves, 2 found in the editions (388 so far)
+p0105.png: 4 staves, 3 found in the editions (391 so far)
+p0106.png: 2 staves, 2 found in the editions (393 so far)
+p0107.png: 4 staves, 4 found in the editions (397 so far)
+p0108.png: 4 staves, 4 found in the editions (401 so far)
+p0109.png: 4 staves, 3 found in the editions (404 so far)
+p0110.png: 4 staves, 4 found in the editions (408 so far)
+p0111.png: 4 staves, 4 found in the editions (412 so far)
+p0112.png: 3 staves, 3 found in the editions (415 so far)
+p0113.png: 4 staves, 4 found in the editions (419 so far)
+p0114.png: 4 staves, 4 found in the editions (423 so far)
+p0115.png: 6 staves, 6 found in the editions (429 so far)
+p0116.png: 4 staves, 4 found in the editions (433 so far)
+p0117.png: 6 staves, 6 found in the editions (439 so far)
+p0118.png: 4 staves, 4 found in the editions (443 so far)
+p0119.png: 5 staves, 5 found in the editions (448 so far)
+p0120.png: 3 staves, 3 found in the editions (451 so far)
+p0121.png: 3 staves, 3 found in the editions (454 so far)
+p0122.png: 3 staves, 3 found in the editions (457 so far)
+p0123.png: 6 staves, 6 found in the editions (463 so far)
+p0124.png: 4 staves, 4 found in the editions (467 so far)
+p0125.png: 6 staves, 6 found in the editions (473 so far)
+p0126.png: 5 staves, 5 found in the editions (478 so far)
+p0127.png: 5 staves, 5 found in the editions (483 so far)
+p0128.png: 4 staves, 4 found in the editions (487 so far)
+p0129.png: 4 staves, 4 found in the editions (491 so far)
+p0130.png: 4 staves, 4 found in the editions (495 so far)
+p0131.png: 5 staves, 4 found in the editions (499 so far)
+p0132.png: 3 staves, 3 found in the editions (502 so far)
+p0133.png: 5 staves, 4 found in the editions (506 so far)
+p0134.png: 4 staves, 4 found in the editions (510 so far)
+p0135.png: 5 staves, 5 found in the editions (515 so far)
+p0136.png: 4 staves, 4 found in the editions (519 so far)
+p0137.png: 6 staves, 6 found in the editions (525 so far)
+p0138.png: 5 staves, 5 found in the editions (530 so far)
+p0139.png: 4 staves, 4 found in the editions (534 so far)
+p0140.png: 3 staves, 3 found in the editions (537 so far)
+p0141.png: 4 staves, 4 found in the editions (541 so far)
+p0142.png: 3 staves, 3 found in the editions (544 so far)
+p0143.png: 4 staves, 4 found in the editions (548 so far)
+p0144.png: 2 staves, 2 found in the editions (550 so far)
+p0145.png: 4 staves, 4 found in the editions (554 so far)
+p0146.png: 2 staves, 2 found in the editions (556 so far)
+p0147.png: 4 staves, 4 found in the editions (560 so far)
+p0148.png: 2 staves, 2 found in the editions (562 so far)
+p0149.png: 4 staves, 4 found in the editions (566 so far)
+p0150.png: 2 staves, 2 found in the editions (568 so far)
+p0151.png: 4 staves, 4 found in the editions (572 so far)
+p0152.png: 3 staves, 3 found in the editions (575 so far)
+p0153.png: 4 staves, 4 found in the editions (579 so far)
+p0154.png: 3 staves, 3 found in the editions (582 so far)
+p0155.png: 5 staves, 5 found in the editions (587 so far)
+p0156.png: 4 staves, 4 found in the editions (591 so far)
+p0157.png: 5 staves, 5 found in the editions (596 so far)
+p0158.png: 4 staves, 4 found in the editions (600 so far)
+p0159.png: 3 staves, 2 found in the editions (602 so far)
+p0160.png: 2 staves, 2 found in the editions (604 so far)
+p0161.png: 3 staves, 3 found in the editions (607 so far)
+p0162.png: 2 staves, 2 found in the editions (609 so far)
+p0163.png: 5 staves, 5 found in the editions (614 so far)
+p0164.png: 3 staves, 3 found in the editions (617 so far)
+p0165.png: 6 staves, 6 found in the editions (623 so far)
+p0166.png: 4 staves, 4 found in the editions (627 so far)
+p0167.png: 5 staves, 5 found in the editions (632 so far)
+p0168.png: 3 staves, 3 found in the editions (635 so far)
+p0169.png: 4 staves, 4 found in the editions (639 so far)
+p0170.png: 4 staves, 4 found in the editions (643 so far)
+p0171.png: 6 staves, 5 found in the editions (648 so far)
+p0172.png: 4 staves, 4 found in the editions (652 so far)
+p0173.png: 6 staves, 5 found in the editions (657 so far)
+p0174.png: 4 staves, 4 found in the editions (661 so far)
+p0175.png: 6 staves, 6 found in the editions (667 so far)
+p0176.png: 6 staves, 5 found in the editions (672 so far)
+p0177.png: 8 staves, 8 found in the editions (680 so far)
+p0178.png: 4 staves, 4 found in the editions (684 so far)
+p0179.png: 6 staves, 6 found in the editions (690 so far)
+p0180.png: 5 staves, 4 found in the editions (694 so far)
+p0181.png: 3 staves, 3 found in the editions (697 so far)
+p0182.png: 3 staves, 3 found in the editions (700 so far)
+p0183.png: 6 staves, 6 found in the editions (706 so far)
