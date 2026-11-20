@@ -1,4 +1,8 @@
 {
- "status": "skipped",
- "note": "stuck pairing the Odhecaton against all of JRP; 0095 does the same with the fixes"
+ "status": "done",
+ "failed_step": null,
+ "started": "2026-11-19 23:11:12",
+ "finished": "2026-11-20 00:22:02",
+ "machine": "teds-desktop",
+ "gpu": "AMD Radeon RX 6700 XT\u0000"
 }

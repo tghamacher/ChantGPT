@@ -2774,3 +2774,38 @@ epoch 6 batch 1900: loss 0.123 (2272 s)
 epoch 6 batch 2000: loss 0.123 (2285 s)
 epoch 6 batch 2100: loss 0.124 (2298 s)
 epoch 6 batch 2200: loss 0.124 (2312 s)
+epoch 6 batch 2300: loss 0.123 (2326 s)
+epoch 6 batch 2400: loss 0.123 (2340 s)
+epoch 6 batch 2500: loss 0.123 (2353 s)
+epoch 6 batch 2600: loss 0.123 (2367 s)
+epoch 6 batch 2700: loss 0.123 (2381 s)
+epoch 6 batch 2800: loss 0.123 (2394 s)
+epoch 6 batch 2900: loss 0.123 (2407 s)
+epoch 6: loss 0.123; synthetic test staves: token errors 1.29%, note errors 1.44%; real: token errors 12.04%, note errors 11.95% (2408 s)
+
+$ recognizer.py test --model training/data/m0094/best.pt --data training/data/petrucci3 --real-labels labels.jsonl --held 10
+77 staves: token errors 19.79%, note errors 19.49%
+
+$ recognizer.py test --model training/data/m0086/best.pt --data training/data/petrucci3 --real-labels labels.jsonl --held 10
+69 staves: token errors 24.25%, note errors 24.27%
+
+$ recognizer.py test --model training/data/m0094/best.pt --data training/data/capitan --real-labels labels.jsonl --held 10
+51 staves: token errors 19.42%, note errors 19.50%
+
+$ recognizer.py test --model training/data/m0086/best.pt --data training/data/capitan --real-labels labels.jsonl --held 10
+51 staves: token errors 19.06%, note errors 19.05%
+
+$ recognizer.py test --model training/data/m0094/best.pt --data training/data/seils2 --real-labels labels.jsonl --held 10
+96 staves: token errors 2.79%, note errors 2.78%
+
+$ recognizer.py test --model training/data/m0086/best.pt --data training/data/seils2 --real-labels labels.jsonl --held 10
+96 staves: token errors 2.68%, note errors 2.67%
+
+$ recognizer.py test --model training/data/m0094/best.pt --data training/data/occo --real-labels labels.jsonl --held 10
+68 staves: token errors 32.96%, note errors 32.05%
+
+$ recognizer.py test --model training/data/m0086/best.pt --data training/data/occo --real-labels labels.jsonl --held 10
+63 staves: token errors 34.57%, note errors 33.48%
+
+$ recognizer.py export --model training/data/m0094/best.pt --mensural --onnx OUT/mensural.onnx
+-> D:\ChantGPT\chantgpt-jobs\results\0094-petrucci/mensural.onnx (5.8 MB)
