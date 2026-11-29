@@ -4859,3 +4859,50 @@ epoch 6 batch 2100: loss 0.156 (2411 s)
 epoch 6 batch 2200: loss 0.156 (2424 s)
 epoch 6 batch 2300: loss 0.155 (2438 s)
 epoch 6 batch 2400: loss 0.155 (2451 s)
+epoch 6 batch 2500: loss 0.155 (2465 s)
+epoch 6 batch 2600: loss 0.155 (2478 s)
+epoch 6 batch 2700: loss 0.155 (2492 s)
+epoch 6 batch 2800: loss 0.155 (2506 s)
+epoch 6 batch 2900: loss 0.155 (2519 s)
+epoch 6 batch 3000: loss 0.155 (2532 s)
+epoch 6 batch 3100: loss 0.155 (2545 s)
+epoch 6: loss 0.155; synthetic test staves: token errors 1.28%, note errors 1.42%; real: token errors 14.54%, note errors 14.45% (2546 s)
+
+$ recognizer.py test --model training/data/m0097/best.pt --data training/data/petrucci6 --real-labels labels.jsonl --held 10
+164 staves: token errors 16.62%, note errors 16.44%
+
+$ recognizer.py test --model training/data/m0095/best.pt --data training/data/petrucci6 --real-labels labels.jsonl --held 10
+164 staves: token errors 15.01%, note errors 14.98%
+
+$ recognizer.py test --model training/data/m0097/best.pt --data training/data/petrucci4 --real-labels labels.jsonl --held 10
+118 staves: token errors 18.33%, note errors 18.22%
+
+$ recognizer.py test --model training/data/m0095/best.pt --data training/data/petrucci4 --real-labels labels.jsonl --held 10
+118 staves: token errors 18.58%, note errors 18.40%
+
+$ recognizer.py test --model training/data/m0097/best.pt --data training/data/capitan --real-labels labels.jsonl --held 10
+51 staves: token errors 19.51%, note errors 19.50%
+
+$ recognizer.py test --model training/data/m0095/best.pt --data training/data/capitan --real-labels labels.jsonl --held 10
+51 staves: token errors 19.59%, note errors 19.68%
+
+$ recognizer.py test --model training/data/m0097/best.pt --data training/data/seils2 --real-labels labels.jsonl --held 10
+96 staves: token errors 2.89%, note errors 2.89%
+
+$ recognizer.py test --model training/data/m0095/best.pt --data training/data/seils2 --real-labels labels.jsonl --held 10
+96 staves: token errors 2.79%, note errors 2.78%
+
+$ recognizer.py test --model training/data/m0097/best.pt --data training/data/occo --real-labels labels.jsonl --held 10
+68 staves: token errors 33.01%, note errors 32.31%
+
+$ recognizer.py test --model training/data/m0095/best.pt --data training/data/occo --real-labels labels.jsonl --held 10
+68 staves: token errors 32.70%, note errors 31.90%
+
+$ recognizer.py test --model training/data/m0097/best.pt --data training/data/petrucci6c --real-labels labels.jsonl --held 10
+38 staves: token errors 18.58%, note errors 18.63%
+
+$ recognizer.py test --model training/data/m0095/best.pt --data training/data/petrucci6c --real-labels labels.jsonl --held 10
+38 staves: token errors 17.58%, note errors 17.79%
+
+$ recognizer.py export --model training/data/m0097/best.pt --mensural --onnx OUT/mensural.onnx
+-> D:\ChantGPT\chantgpt-jobs\results\0097-petrucci-more/mensural.onnx (5.9 MB)
