@@ -3190,3 +3190,1520 @@ petrucci_odhecaton_c3/p0550.png …
 p0550.png: 2 staves, 2 found in the editions (2224 so far; 1 s)
 petrucci_odhecaton_c3/p0551.png …
 p0551.png: 6 staves, 6 found in the editions (2230 so far; 2 s)
+petrucci_odhecaton_c3/p0552.png …
+p0552.png: 5 staves, 5 found in the editions (2235 so far; 4 s)
+petrucci_odhecaton_c3/p0553.png …
+p0553.png: 8 staves, 7 found in the editions (2242 so far; 5 s)
+petrucci_odhecaton_c3/p0554.png …
+p0554.png: 6 staves, 6 found in the editions (2248 so far; 1 s)
+petrucci_odhecaton_c3/p0555.png …
+p0555.png: 4 staves, 4 found in the editions (2252 so far; 2 s)
+petrucci_odhecaton_c3/p0556.png …
+p0556.png: 4 staves, 3 found in the editions (2255 so far; 2 s)
+petrucci_odhecaton_c3/p0557.png …
+p0557.png: 5 staves, 5 found in the editions (2260 so far; 2 s)
+petrucci_odhecaton_c3/p0558.png …
+p0558.png: 4 staves, 4 found in the editions (2264 so far; 2 s)
+petrucci_odhecaton_c3/p0559.png …
+p0559.png: 3 staves, 3 found in the editions (2267 so far; 1 s)
+petrucci_odhecaton_c3/p0560.png …
+p0560.png: 3 staves, 2 found in the editions (2269 so far; 2 s)
+petrucci_odhecaton_c3/p0561.png …
+p0561.png: 4 staves, 4 found in the editions (2273 so far; 2 s)
+petrucci_odhecaton_c3/p0562.png …
+p0562.png: 4 staves, 4 found in the editions (2277 so far; 2 s)
+petrucci_odhecaton_c3/p0563.png …
+p0563.png: 5 staves, 5 found in the editions (2282 so far; 3 s)
+petrucci_odhecaton_c3/p0564.png …
+p0564.png: 4 staves, 4 found in the editions (2286 so far; 2 s)
+petrucci_odhecaton_c3/p0565.png …
+p0565.png: 5 staves, 5 found in the editions (2291 so far; 2 s)
+petrucci_odhecaton_c3/p0566.png …
+p0566.png: 5 staves, 5 found in the editions (2296 so far; 2 s)
+petrucci_odhecaton_c3/p0567.png …
+p0567.png: 4 staves, 4 found in the editions (2300 so far; 1 s)
+petrucci_odhecaton_c3/p0568.png …
+p0568.png: 4 staves, 4 found in the editions (2304 so far; 2 s)
+petrucci_odhecaton_c3/p0569.png …
+p0569.png: 7 staves, 7 found in the editions (2311 so far; 4 s)
+petrucci_odhecaton_c3/p0570.png …
+p0570.png: 5 staves, 5 found in the editions (2316 so far; 2 s)
+petrucci_odhecaton_c3/p0571.png …
+p0571.png: 5 staves, 5 found in the editions (2321 so far; 2 s)
+petrucci_odhecaton_c3/p0572.png …
+p0572.png: 4 staves, 4 found in the editions (2325 so far; 3 s)
+petrucci_odhecaton_c3/p0573.png …
+p0573.png: 6 staves, 6 found in the editions (2331 so far; 3 s)
+petrucci_odhecaton_c3/p0574.png …
+p0574.png: 5 staves, 5 found in the editions (2336 so far; 2 s)
+petrucci_odhecaton_c3/p0575.png …
+p0575.png: 4 staves, 4 found in the editions (2340 so far; 2 s)
+petrucci_odhecaton_c3/p0576.png …
+p0576.png: 4 staves, 3 found in the editions (2343 so far; 2 s)
+petrucci_odhecaton_c3/p0577.png …
+p0577.png: 5 staves, 4 found in the editions (2347 so far; 3 s)
+petrucci_odhecaton_c3/p0578.png …
+p0578.png: 4 staves, 4 found in the editions (2351 so far; 1 s)
+petrucci_odhecaton_c3/p0579.png …
+p0579.png: 4 staves, 4 found in the editions (2355 so far; 2 s)
+petrucci_odhecaton_c3/p0580.png …
+p0580.png: 4 staves, 4 found in the editions (2359 so far; 2 s)
+petrucci_odhecaton_c3/p0581.png …
+p0581.png: 5 staves, 5 found in the editions (2364 so far; 2 s)
+petrucci_odhecaton_c3/p0582.png …
+p0582.png: 4 staves, 4 found in the editions (2368 so far; 1 s)
+petrucci_odhecaton_c3/p0583.png …
+p0583.png: 4 staves, 4 found in the editions (2372 so far; 1 s)
+petrucci_odhecaton_c3/p0584.png …
+p0584.png: 3 staves, 3 found in the editions (2375 so far; 2 s)
+petrucci_odhecaton_c3/p0585.png …
+p0585.png: 5 staves, 5 found in the editions (2380 so far; 3 s)
+petrucci_odhecaton_c3/p0586.png …
+p0586.png: 4 staves, 3 found in the editions (2383 so far; 2 s)
+petrucci_odhecaton_c3/p0587.png …
+p0587.png: 7 staves, 7 found in the editions (2390 so far; 4 s)
+petrucci_odhecaton_c3/p0588.png …
+p0588.png: 8 staves, 7 found in the editions (2397 so far; 4 s)
+petrucci_odhecaton_c3/p0589.png …
+p0589.png: 5 staves, 5 found in the editions (2402 so far; 3 s)
+petrucci_odhecaton_c3/p0590.png …
+p0590.png: 4 staves, 3 found in the editions (2405 so far; 1 s)
+petrucci_odhecaton_c3/p0591.png …
+p0591.png: 6 staves, 5 found in the editions (2410 so far; 2 s)
+petrucci_odhecaton_c3/p0592.png …
+p0592.png: 6 staves, 5 found in the editions (2415 so far; 5 s)
+petrucci_odhecaton_c3/p0593.png …
+p0593.png: 5 staves, 5 found in the editions (2420 so far; 2 s)
+petrucci_odhecaton_c3/p0594.png …
+p0594.png: 3 staves, 3 found in the editions (2423 so far; 2 s)
+petrucci_odhecaton_c3/p0595.png …
+p0595.png: 6 staves, 6 found in the editions (2429 so far; 3 s)
+petrucci_odhecaton_c3/p0596.png …
+p0596.png: 6 staves, 6 found in the editions (2435 so far; 3 s)
+petrucci_odhecaton_c3/p0597.png …
+p0597.png: 6 staves, 4 found in the editions (2439 so far; 3 s)
+petrucci_odhecaton_c3/p0598.png …
+p0598.png: 6 staves, 5 found in the editions (2444 so far; 2 s)
+petrucci_odhecaton_c3/p0599.png …
+p0599.png: 4 staves, 4 found in the editions (2448 so far; 2 s)
+petrucci_odhecaton_c3/p0600.png …
+p0600.png: 4 staves, 4 found in the editions (2452 so far; 3 s)
+petrucci_odhecaton_c3/p0601.png …
+p0601.png: 5 staves, 4 found in the editions (2456 so far; 3 s)
+petrucci_odhecaton_c3/p0602.png …
+p0602.png: 3 staves, 3 found in the editions (2459 so far; 1 s)
+petrucci_odhecaton_c3/p0603.png …
+p0603.png: 5 staves, 5 found in the editions (2464 so far; 2 s)
+petrucci_odhecaton_c3/p0604.png …
+p0604.png: 4 staves, 4 found in the editions (2468 so far; 3 s)
+petrucci_odhecaton_c3/p0605.png …
+p0605.png: 5 staves, 5 found in the editions (2473 so far; 2 s)
+petrucci_odhecaton_c3/p0606.png …
+p0606.png: 5 staves, 5 found in the editions (2478 so far; 2 s)
+petrucci_odhecaton_c3/p0607.png …
+p0607.png: 6 staves, 6 found in the editions (2484 so far; 3 s)
+petrucci_odhecaton_c3/p0608.png …
+p0608.png: 5 staves, 5 found in the editions (2489 so far; 3 s)
+petrucci_odhecaton_c3/p0609.png …
+p0609.png: 5 staves, 5 found in the editions (2494 so far; 3 s)
+petrucci_odhecaton_c3/p0610.png …
+p0610.png: 3 staves, 3 found in the editions (2497 so far; 2 s)
+petrucci_odhecaton_c3/p0611.png …
+p0611.png: 6 staves, 6 found in the editions (2503 so far; 2 s)
+petrucci_odhecaton_c3/p0612.png …
+p0612.png: 6 staves, 6 found in the editions (2509 so far; 3 s)
+petrucci_odhecaton_c3/p0613.png …
+p0613.png: 5 staves, 5 found in the editions (2514 so far; 4 s)
+petrucci_odhecaton_c3/p0614.png …
+p0614.png: 5 staves, 5 found in the editions (2519 so far; 1 s)
+petrucci_odhecaton_c3/p0615.png …
+p0615.png: 7 staves, 7 found in the editions (2526 so far; 3 s)
+petrucci_odhecaton_c3/p0616.png …
+p0616.png: 6 staves, 6 found in the editions (2532 so far; 3 s)
+petrucci_odhecaton_c3/p0617.png …
+p0617.png: 8 staves, 7 found in the editions (2539 so far; 4 s)
+petrucci_odhecaton_c3/p0618.png …
+p0618.png: 7 staves, 6 found in the editions (2545 so far; 2 s)
+petrucci_odhecaton_c3/p0619.png …
+p0619.png: 4 staves, 4 found in the editions (2549 so far; 1 s)
+petrucci_odhecaton_c3/p0620.png …
+p0620.png: 6 staves, 6 found in the editions (2555 so far; 4 s)
+petrucci_odhecaton_c3/p0621.png …
+p0621.png: 4 staves, 4 found in the editions (2559 so far; 3 s)
+petrucci_odhecaton_c3/p0622.png …
+p0622.png: 4 staves, 4 found in the editions (2563 so far; 2 s)
+petrucci_odhecaton_c3/p0623.png …
+p0623.png: 6 staves, 6 found in the editions (2569 so far; 3 s)
+petrucci_odhecaton_c3/p0624.png …
+p0624.png: 5 staves, 5 found in the editions (2574 so far; 3 s)
+petrucci_odhecaton_c3/p0625.png …
+p0625.png: 4 staves, 4 found in the editions (2578 so far; 3 s)
+petrucci_odhecaton_c3/p0626.png …
+p0626.png: 3 staves, 3 found in the editions (2581 so far; 1 s)
+petrucci_odhecaton_c3/p0627.png …
+p0627.png: 4 staves, 4 found in the editions (2585 so far; 2 s)
+petrucci_odhecaton_c3/p0628.png …
+p0628.png: 3 staves, 3 found in the editions (2588 so far; 2 s)
+petrucci_odhecaton_c3/p0629.png …
+p0629.png: 3 staves, 3 found in the editions (2591 so far; 3 s)
+petrucci_odhecaton_c3/p0630.png …
+p0630.png: 2 staves, 2 found in the editions (2593 so far; 1 s)
+petrucci_odhecaton_c3/p0631.png …
+p0631.png: 6 staves, 6 found in the editions (2599 so far; 3 s)
+petrucci_odhecaton_c3/p0632.png …
+p0632.png: 5 staves, 4 found in the editions (2603 so far; 2 s)
+petrucci_odhecaton_c3/p0633.png …
+p0633.png: 3 staves, 3 found in the editions (2606 so far; 2 s)
+petrucci_odhecaton_c3/p0634.png …
+p0634.png: 3 staves, 3 found in the editions (2609 so far; 1 s)
+petrucci_odhecaton_c3/p0635.png …
+p0635.png: 7 staves, 7 found in the editions (2616 so far; 2 s)
+petrucci_odhecaton_c3/p0636.png …
+p0636.png: 7 staves, 4 found in the editions (2620 so far; 5 s)
+petrucci_odhecaton_c3/p0637.png …
+p0637.png: 9 staves, 9 found in the editions (2629 so far; 6 s)
+petrucci_odhecaton_c3/p0638.png …
+p0638.png: 7 staves, 6 found in the editions (2635 so far; 2 s)
+petrucci_odhecaton_c3/p0639.png …
+p0639.png: 5 staves, 5 found in the editions (2640 so far; 2 s)
+petrucci_odhecaton_c3/p0640.png …
+p0640.png: 4 staves, 4 found in the editions (2644 so far; 2 s)
+petrucci_odhecaton_c3/p0641.png …
+p0641.png: 3 staves, 3 found in the editions (2647 so far; 1 s)
+petrucci_odhecaton_c3/p0642.png …
+p0642.png: 2 staves, 2 found in the editions (2649 so far; 1 s)
+petrucci_odhecaton_c3/p0643.png …
+p0643.png: 5 staves, 5 found in the editions (2654 so far; 2 s)
+petrucci_odhecaton_c3/p0644.png …
+p0644.png: 5 staves, 5 found in the editions (2659 so far; 3 s)
+petrucci_odhecaton_c3/p0645.png …
+p0645.png: 3 staves, 3 found in the editions (2662 so far; 2 s)
+petrucci_odhecaton_c3/p0646.png …
+p0646.png: 2 staves, 2 found in the editions (2664 so far; 1 s)
+petrucci_odhecaton_c3/p0647.png …
+p0647.png: 6 staves, 6 found in the editions (2670 so far; 2 s)
+petrucci_odhecaton_c3/p0648.png …
+p0648.png: 5 staves, 5 found in the editions (2675 so far; 3 s)
+petrucci_odhecaton_c3/p0649.png …
+p0649.png: 3 staves, 3 found in the editions (2678 so far; 2 s)
+petrucci_odhecaton_c3/p0650.png …
+p0650.png: 2 staves, 2 found in the editions (2680 so far; 1 s)
+petrucci_odhecaton_c3/p0651.png …
+p0651.png: 3 staves, 3 found in the editions (2683 so far; 1 s)
+petrucci_odhecaton_c3/p0652.png …
+p0652.png: 2 staves, 2 found in the editions (2685 so far; 1 s)
+petrucci_odhecaton_c3/p0653.png …
+p0653.png: 6 staves, 6 found in the editions (2691 so far; 3 s)
+petrucci_odhecaton_c3/p0654.png …
+p0654.png: 1 staves, 1 found in the editions (2692 so far; 1 s)
+petrucci_odhecaton_c3/p0655.png …
+p0655.png: 0 staves, 0 found in the editions (2692 so far; 0 s)
+petrucci_odhecaton_c3/p0656.png …
+p0656.png: 2 staves, 2 found in the editions (2694 so far; 2 s)
+petrucci_odhecaton_c3/p0657.png …
+p0657.png: 4 staves, 4 found in the editions (2698 so far; 3 s)
+petrucci_odhecaton_c3/p0658.png …
+p0658.png: 0 staves, 0 found in the editions (2698 so far; 0 s)
+petrucci_odhecaton_c3/p0659.png …
+p0659.png: 2 staves, 2 found in the editions (2700 so far; 1 s)
+petrucci_odhecaton_c3/p0660.png …
+p0660.png: 4 staves, 4 found in the editions (2704 so far; 2 s)
+petrucci_odhecaton_c3/p0661.png …
+p0661.png: 3 staves, 3 found in the editions (2707 so far; 1 s)
+petrucci_odhecaton_c3/p0662.png …
+p0662.png: 2 staves, 2 found in the editions (2709 so far; 1 s)
+petrucci_odhecaton_c3/p0663.png …
+p0663.png: 6 staves, 6 found in the editions (2715 so far; 2 s)
+petrucci_odhecaton_c3/p0664.png …
+p0664.png: 6 staves, 6 found in the editions (2721 so far; 4 s)
+petrucci_odhecaton_c3/p0665.png …
+p0665.png: 5 staves, 5 found in the editions (2726 so far; 3 s)
+petrucci_odhecaton_c3/p0666.png …
+p0666.png: 4 staves, 4 found in the editions (2730 so far; 1 s)
+petrucci_odhecaton_c3/p0667.png …
+p0667.png: 6 staves, 6 found in the editions (2736 so far; 2 s)
+petrucci_odhecaton_c3/p0668.png …
+p0668.png: 5 staves, 5 found in the editions (2741 so far; 3 s)
+petrucci_odhecaton_c3/p0669.png …
+p0669.png: 3 staves, 3 found in the editions (2744 so far; 2 s)
+petrucci_odhecaton_c3/p0670.png …
+p0670.png: 3 staves, 2 found in the editions (2746 so far; 1 s)
+petrucci_odhecaton_c3/p0671.png …
+p0671.png: 5 staves, 5 found in the editions (2751 so far; 2 s)
+petrucci_odhecaton_c3/p0672.png …
+p0672.png: 4 staves, 4 found in the editions (2755 so far; 3 s)
+petrucci_odhecaton_c3/p0673.png …
+p0673.png: 4 staves, 3 found in the editions (2758 so far; 3 s)
+petrucci_odhecaton_c3/p0674.png …
+p0674.png: 4 staves, 4 found in the editions (2762 so far; 2 s)
+petrucci_odhecaton_c3/p0675.png …
+p0675.png: 6 staves, 6 found in the editions (2768 so far; 2 s)
+petrucci_odhecaton_c3/p0676.png …
+p0676.png: 4 staves, 4 found in the editions (2772 so far; 3 s)
+petrucci_odhecaton_c3/p0677.png …
+p0677.png: 8 staves, 8 found in the editions (2780 so far; 4 s)
+petrucci_odhecaton_c3/p0678.png …
+p0678.png: 0 staves, 0 found in the editions (2780 so far; 0 s)
+petrucci_odhecaton_c3/p0679.png …
+p0679.png: 3 staves, 3 found in the editions (2783 so far; 2 s)
+petrucci_odhecaton_c3/p0680.png …
+p0680.png: 3 staves, 3 found in the editions (2786 so far; 1 s)
+petrucci_odhecaton_c3/p0681.png …
+p0681.png: 0 staves, 0 found in the editions (2786 so far; 1 s)
+petrucci_odhecaton_c3/p0682.png …
+p0682.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0683.png …
+p0683.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0684.png …
+p0684.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0685.png …
+p0685.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0686.png …
+p0686.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0687.png …
+p0687.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0688.png …
+p0688.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0689.png …
+p0689.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0690.png …
+p0690.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0691.png …
+p0691.png: 0 staves, 0 found in the editions (2786 so far; 1 s)
+petrucci_odhecaton_c3/p0692.png …
+p0692.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0693.png …
+p0693.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0694.png …
+p0694.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0695.png …
+p0695.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0696.png …
+p0696.png: 0 staves, 0 found in the editions (2786 so far; 0 s)
+petrucci_odhecaton_c3/p0697.png …
+p0697.png: 1 staves, 1 found in the editions (2787 so far; 1 s)
+petrucci_odhecaton_c3/p0698.png …
+p0698.png: 1 staves, 1 found in the editions (2788 so far; 1 s)
+Agr1001a-Missa_In_myne_zin-Gloria: 9 staves; the source's values the edition's; at the edition's pitch
+Agr1001a-Missa_In_myne_zin-Gloria: only 0 of 8 staves in time with it: left out
+Agr1001b-Missa_In_myne_zin-Credo: 9 staves; the source's values the edition's; at the edition's pitch
+Agr1001b-Missa_In_myne_zin-Credo: only 1 of 9 staves in time with it: left out
+Agr1001c-Missa_In_myne_zin-Sanctus: 14 staves; the source's values the edition's; at the edition's pitch
+Agr1001c-Missa_In_myne_zin-Sanctus: only 0 of 9 staves in time with it: left out
+Agr1001d-Missa_In_myne_zin-Agnus: 7 staves; the source's values the edition's; at the edition's pitch
+Agr1001d-Missa_In_myne_zin-Agnus: only 0 of 7 staves in time with it: left out
+Agr1004b-Missa_Malheur_me_bat-Gloria: 13 staves; the source's values the edition's; at the edition's pitch
+Agr1004b-Missa_Malheur_me_bat-Gloria: only 2 of 11 staves in time with it: left out
+Agr1004c-Missa_Malheur_me_bat-Credo: 8 staves; the source's values the edition's; at the edition's pitch
+Agr1004c-Missa_Malheur_me_bat-Credo: only 2 of 8 staves in time with it: left out
+Agr1004d-Missa_Malheur_me_bat-Sanctus: 8 staves; the source's values the edition's; at the edition's pitch
+Agr1004d-Missa_Malheur_me_bat-Sanctus: only 0 of 8 staves in time with it: left out
+Agr1004e-Missa_Malheur_me_bat-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Agr1004e-Missa_Malheur_me_bat-Agnus: only 0 of 5 staves in time with it: left out
+Agr3002-Lheure_est_venue__Circumdederunt_me: 3 staves; the source's values the edition's; at the edition's pitch
+Agr3002-Lheure_est_venue__Circumdederunt_me: only 0 of 3 staves in time with it: left out
+Agr3051-Tout_a_par_moy_I: 30 staves; the source's values the edition's; at the edition's pitch
+Ano0207a-Missa_sine_nomine_Kyrie: 1 staves: too few to trust, left out
+Ano0207b-Missa_sine_nomine_Gloria: 1 staves: too few to trust, left out
+Ano0207c-Missa_sine_nomine_Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Ano0207c-Missa_sine_nomine_Credo: only 1 of 4 staves in time with it: left out
+Ano0207d-Missa_sine_nomine_Sanctus: 2 staves: too few to trust, left out
+Ano0207e-Missa_sine_nomine_Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Ano0207e-Missa_sine_nomine_Agnus: only 0 of 5 staves in time with it: left out
+Ano0422-Ave_panis_angelorum: 1 staves: too few to trust, left out
+Ano0510-Ce_nest_pas_sans: 1 staves: too few to trust, left out
+Ano1001a-Missa_Bergerette_savoysienne-Kyrie-Jena_32: 1 staves: too few to trust, left out
+Ano1001b-Missa_Bergerette_savoysienne-Gloria-Jena_32: 6 staves; the source's values the edition's; at the edition's pitch
+Ano1001b-Missa_Bergerette_savoysienne-Gloria-Jena_32: only 0 of 6 staves in time with it: left out
+Ano1001d-Missa_Bergerette_savoysienne-Sanctus-Jena_32: 4 staves; the source's values the edition's; at the edition's pitch
+Ano1001d-Missa_Bergerette_savoysienne-Sanctus-Jena_32: only 0 of 4 staves in time with it: left out
+Ano1001e-Missa_Bergerette_savoysienne-Agnus-Jena_32: 1 staves: too few to trust, left out
+Ano1002-Sanctus_Super_iste_puer_magnus--Munich_3154: 8 staves; the source's values the edition's; at the edition's pitch
+Ano1002-Sanctus_Super_iste_puer_magnus--Munich_3154: only 1 of 8 staves in time with it: left out
+Ano1025a-Missa_Lardant_desir-Kyrie-Cappella_Sistina_51: 2 staves: too few to trust, left out
+Ano1025d-Missa_Lardant_desir-Sanctus-Cappella_Sistina_51: 3 staves; the source's values the edition's; at the edition's pitch
+Ano1025d-Missa_Lardant_desir-Sanctus-Cappella_Sistina_51: only 0 of 3 staves in time with it: left out
+Ano1025e-Missa_Lardant_desir-Agnus-Cappella_Sistina_51: 4 staves; the source's values the edition's; at the edition's pitch
+Ano1025e-Missa_Lardant_desir-Agnus-Cappella_Sistina_51: only 0 of 4 staves in time with it: left out
+Ano1026a-Missa_Gross_senen-Kyrie--Trent_89: 2 staves: too few to trust, left out
+Ano1026c-Missa_Gross_senen-Credo--Trent_89: 4 staves; the source's values the edition's; at the edition's pitch
+Ano1026c-Missa_Gross_senen-Credo--Trent_89: only 0 of 4 staves in time with it: left out
+Ano2002-O_beate_Sebastiane--Trent_90: 1 staves: too few to trust, left out
+Ano2073-Ave_Maria...virgo_serena--Munich_41: 4 staves; the source's values the edition's; at the edition's pitch
+Ano2073-Ave_Maria...virgo_serena--Munich_41: only 0 of 4 staves in time with it: left out
+Ano3002-Tambur_tambur--Cortona__Paris: 7 staves; the source's values the edition's; at the edition's pitch
+Ano3002-Tambur_tambur--Cortona__Paris: only 0 of 7 staves in time with it: left out
+Ano3004-O_Belle_dyane--Laborde: 1 staves: too few to trust, left out
+Ano3020-Donne_vidue__Tarrach_barach__Jeus_diray--Pixerecourt_Chansonnier: 3 staves; the source's values the edition's; at the edition's pitch
+Ano3020-Donne_vidue__Tarrach_barach__Jeus_diray--Pixerecourt_Chansonnier: only 0 of 3 staves in time with it: left out
+Ano3025-Las_quel_plaisir__Or_y_vient__La_mousque--Escorial_B: 1 staves: too few to trust, left out
+Ano3027-Noes_vous_point_le_coc__Cocq_en_lorge--Escorial_B: 1 staves: too few to trust, left out
+Ano3029-Puis_quaultrement__Marchez_la_dureau--rondeau: 3 staves; the source's values the edition's; at the edition's pitch
+Ano3029-Puis_quaultrement__Marchez_la_dureau--rondeau: only 0 of 3 staves in time with it: left out
+Ano3030-Puisque_a_chascun_ris__Pardonnez_moi__Lautrier_maloie--rondeau: 1 staves: too few to trust, left out
+Ano3034-Rolet__La_tricotee__Maistre_Piere--Escorial_B: 1 staves: too few to trust, left out
+Ano3036-Se_je_mue__Adieu_pour_mesouen--rondeau: 1 staves: too few to trust, left out
+Ano3089-Fortuna_desperata--a_4: 7 staves; the source's values the edition's; at the edition's pitch
+Ano3104-Jamais_ne_seray_amoureulx--rondeau: 1 staves: too few to trust, left out
+Ano3105-Jamais_si_bien_ne_me_peut_advenir--rondeau: 1 staves: too few to trust, left out
+Ano3115-Mon_cueur_a_demy_se_depart--rondeau: 3 staves; the source's values the edition's; at the edition's pitch
+Ano3115-Mon_cueur_a_demy_se_depart--rondeau: only 0 of 3 staves in time with it: left out
+Ano3116-Nesse_pas_bien_pour_departir--rondeau: 1 staves: too few to trust, left out
+Ano3117-Nul_ne_me_doit_de_ce_blamer--rondeau: 1 staves: too few to trust, left out
+Ano3119-Ostez_la_moi_de_mon_oreille--virelai: 1 staves: too few to trust, left out
+Ano3120-Par_Dieu_ma_dame_cest_a_tort--virelai: 1 staves: too few to trust, left out
+Ano3131-Jay_pris_amours_a_ma_devise--prob_orig_version: 4 staves; the source's values the edition's; at the edition's pitch
+Ano3151-Jen_ay_le_deul_et_vous_la_joie--rondeau__Dijon_Chansonnier: 1 staves: too few to trust, left out
+Ano3152-Jamais_nul_jour_de_ma_vie--rondeau__Dijon_Chansonnier: 1 staves: too few to trust, left out
+Ano7131.2-Jay_pris_amours_a_ma_devise--version_with_low_Ct: 2 staves: too few to trust, left out
+Bin3070-Tout_a_par_moy: 5 staves; the source's values the edition's; at the edition's pitch
+Bru1011c-Missa_Pro_defunctis-Dies_irae-Sequence: 1 staves: too few to trust, left out
+Bru2012-Gloria_laus_et_honor: 8 staves; the source's values the edition's; at the edition's pitch
+Bru2012-Gloria_laus_et_honor: only 1 of 8 staves in time with it: left out
+Bus1001a-Missa_Lhomme_arme-Kyrie: 2 staves: too few to trust, left out
+Bus1001b-Missa_Lhomme_arme-Gloria: 6 staves; the source's values the edition's; at the edition's pitch
+Bus1001b-Missa_Lhomme_arme-Gloria: only 0 of 6 staves in time with it: left out
+Bus1001c-Missa_Lhomme_arme-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Bus1001c-Missa_Lhomme_arme-Credo: only 0 of 4 staves in time with it: left out
+Bus1001d-Missa_Lhomme_arme-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Bus1001d-Missa_Lhomme_arme-Sanctus: only 0 of 4 staves in time with it: left out
+Bus1001e-Missa_Lhomme_arme-Agnus: 4 staves; the source's values the edition's; at the edition's pitch
+Bus1001e-Missa_Lhomme_arme-Agnus: only 0 of 4 staves in time with it: left out
+Bus2003-Anima_mea_liquefacta_est__Stirips_Jesse: 5 staves; the source's values the edition's; at the edition's pitch
+Bus2003-Anima_mea_liquefacta_est__Stirips_Jesse: only 0 of 5 staves in time with it: left out
+Bus2004-Anthoni_usque_limina: 8 staves; the source's values the edition's; at the edition's pitch
+Bus2004-Anthoni_usque_limina: only 1 of 7 staves in time with it: left out
+Bus2007-In_hydraulis: 4 staves; the source's values the edition's; at the edition's pitch
+Bus2007-In_hydraulis: only 0 of 4 staves in time with it: left out
+Bus3001-Acordes_moy: 1 staves: too few to trust, left out
+Bus3003-Amors_nous_traite__Je_men_voy: 1 staves: too few to trust, left out
+Bus3004-A_qui_vens_tu_tes_coquilles: 1 staves: too few to trust, left out
+Bus3006-A_une_dame: 1 staves: too few to trust, left out
+Bus3009-Bel_Acueil_le_sergent_dAmours: 1 staves: too few to trust, left out
+Bus3010-Bone_chere: 1 staves: too few to trust, left out
+Bus3012-Cest_bien_malheur: 1 staves: too few to trust, left out
+Bus3013-Cest_vous_en_qui_jay_esperance: 2 staves: too few to trust, left out
+Bus3015-Con_tutta_gentileca: 3 staves; the source's values the edition's; at the edition's pitch
+Bus3015-Con_tutta_gentileca: only 0 of 3 staves in time with it: left out
+Bus3016-Corps_digne__Dieu_quel_mariage: 12 staves; the source's values the edition's; at the edition's pitch
+Bus3017-En_soustenant_vostre_querelle: 1 staves: too few to trust, left out
+Bus3019-En_voyant_sa_dame: 2 staves: too few to trust, left out
+Bus3020-Estil_merchy: 1 staves: too few to trust, left out
+Bus3022-Faulx_mesdisans: 1 staves: too few to trust, left out
+Bus3025-In_myne_zynn: 21 staves; the source's values the edition's; at the edition's pitch
+Bus3026-Ja_que_li_ne_si_attende: 3 staves; the source's values the edition's; at the edition's pitch
+Bus3026-Ja_que_li_ne_si_attende: only 2 of 3 staves in time with it: left out
+Bus3027-Jay_mains_de_biens: 1 staves: too few to trust, left out
+Bus3028-Je_mesbais_de_vous: 1 staves: too few to trust, left out
+Bus3029-Je_ne_demande_aultre_degre: 1 staves: too few to trust, left out
+Bus3036-Le_corps_sen_va: 1 staves: too few to trust, left out
+Bus3037-Le_monde_est_tel: 4 staves; the source's values the edition's; at the edition's pitch
+Bus3037-Le_monde_est_tel: only 0 of 4 staves in time with it: left out
+Bus3038-Ma_demoiselle_ma_maistresse: 1 staves: too few to trust, left out
+Bus3039-Maintes_femmes: 17 staves; the source's values the edition's; at the edition's pitch
+Bus3040-Ma_plus_quassez: 1 staves: too few to trust, left out
+Bus3044-Mon_seul_et_cele_souvenir: 2 staves: too few to trust, left out
+Bus3051-Quelque_pauvre_homme_I: 1 staves: too few to trust, left out
+Bus3055-Soudainement_mon_cueur_a_pris: 1 staves: too few to trust, left out
+Bus3056-Terrible_dame: 1 staves: too few to trust, left out
+Bus3057-Une_filleresse_destouppes__Sil_y_a_compagnon__Vostre_amour: 14 staves; the source's values the edition's; at the edition's pitch
+Bus3058-Ung_grand_povre_homme: 1 staves: too few to trust, left out
+Bus3062-Vostre_gracieuse_acointance: 1 staves: too few to trust, left out
+Bus3064-Armours_fait_moult_tant__Il_est_de_bonne_heure_ne__Tant_que_nostre_argent_dura: 3 staves; the source's values the edition's; at the edition's pitch
+Bus3064-Armours_fait_moult_tant__Il_est_de_bonne_heure_ne__Tant_que_nostre_argent_dura: only 1 of 3 staves in time with it: left out
+Com1002d-Missa_Lhomme_arme-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Com1002d-Missa_Lhomme_arme-Sanctus: only 0 of 3 staves in time with it: left out
+Com1002e-Missa_Lhomme_arme-Agnus: 2 staves: too few to trust, left out
+Com2002a-Hodie_nobis_cycle-Hodie_nobis: 3 staves; the source's values the edition's; at the edition's pitch
+Com2002a-Hodie_nobis_cycle-Hodie_nobis: only 0 of 3 staves in time with it: left out
+Com3028-Nous_sommes_de_lordre_de_Saint_Babouin: 1 staves: too few to trust, left out
+Com3029-Pensant_au_bien_que_ma_dame_ma_fait: 1 staves: too few to trust, left out
+Com3030-Pleut_or_a_Dieu_que_naymasse_jamais: 1 staves: too few to trust, left out
+Com3031-Pour_estre_ou_nombre_des_loyaulx: 1 staves: too few to trust, left out
+Com3032-Puis_que_si_bien_mest_advenu: 1 staves: too few to trust, left out
+Com3033-Reveille_toy_franc_cuer_joyeulx: 1 staves: too few to trust, left out
+Com3035-Se_mieulx_ne_vient_damours_peu_me_contente: 3 staves; the source's values the edition's; at the edition's pitch
+Com3035-Se_mieulx_ne_vient_damours_peu_me_contente: only 0 of 3 staves in time with it: left out
+Com3036-Se_pis_ne_vient_damours_je_me_contente: 1 staves: too few to trust, left out
+Com3039-Sourdes_regretz_avironez_mon_cueur: 1 staves: too few to trust, left out
+Com3040-Tant_ha_bon_oeul: 5 staves; the source's values the edition's; at the edition's pitch
+Com3040-Tant_ha_bon_oeul: only 0 of 5 staves in time with it: left out
+Com3042-Une_plaisante_fillette: 30 staves; the source's values the edition's; at the edition's pitch
+Com3043-Un_franc_archier_a_la_guerre_sen_va: 3 staves; the source's values the edition's; at the edition's pitch
+Com3043-Un_franc_archier_a_la_guerre_sen_va: only 0 of 3 staves in time with it: left out
+Com3044-Va_ten_regret_celuy_qui_me_convoye: 1 staves: too few to trust, left out
+Com3045-Venes_regretz_venes_il_en_est_heure: 3 staves; the source's values the edition's; at the edition's pitch
+Com3045-Venes_regretz_venes_il_en_est_heure: only 0 of 3 staves in time with it: left out
+Com3049-Vous_me_faittes_morir_denvie: 2 staves: too few to trust, left out
+Com3050-Vray_Dieu_quel_payne_messe: 8 staves; the source's values the edition's; at the edition's pitch
+Com3051-Che_fa_la_ramacina: 1 staves: too few to trust, left out
+Das1002a-Missa_Preter_rerum_seriem-Kyrie: 2 staves: too few to trust, left out
+Das1002b-Missa_Preter_rerum_seriem-Gloria: 5 staves; the source's values the edition's; at the edition's pitch
+Das1002b-Missa_Preter_rerum_seriem-Gloria: only 0 of 5 staves in time with it: left out
+Das1002c-Missa_Preter_rerum_seriem-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Das1002c-Missa_Preter_rerum_seriem-Credo: only 0 of 4 staves in time with it: left out
+Das1002e-Missa_Preter_rerum_seriem-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Das1002e-Missa_Preter_rerum_seriem-Agnus: only 0 of 1 staves in time with it: left out
+Duf1002a-Missa_Ave_regina_celorum-Kyrie: 4 staves; the source's values the edition's; at the edition's pitch
+Duf1002a-Missa_Ave_regina_celorum-Kyrie: only 0 of 2 staves in time with it: left out
+Duf1002d-Missa_Ave_regina_celorum-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Duf1002d-Missa_Ave_regina_celorum-Sanctus: only 0 of 1 staves in time with it: left out
+Duf1003b-Missa_Ecce_ancilla_domini-Gloria: 1 staves: too few to trust, left out
+Duf1003c-Missa_Ecce_ancilla_domini-Credo: 2 staves: too few to trust, left out
+Duf1003e-Missa_Ecce_ancilla_domini-Agnus: 2 staves: too few to trust, left out
+Duf1004d-Missa_Lhomme_arme-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Duf1004d-Missa_Lhomme_arme-Sanctus: only 0 of 4 staves in time with it: left out
+Duf1004e-Missa_Lhomme_arme-Agnus: 1 staves: too few to trust, left out
+Duf1005d-Missa_Se_la_face_ay_pale-Sanctus: 2 staves: too few to trust, left out
+Duf2054-Nuper_rosarum_flores__Terribilis_est_locus_iste: 1 staves: too few to trust, left out
+Duf3014-Resvellies_vous_et_faites_chiere_lye--ballade: 2 staves: too few to trust, left out
+Duf3069-Resvelons_nous_resvelons_amoureux__Alons_en_bien_tos_au_may: 1 staves: too few to trust, left out
+Duf3078-Malheureulx_cueur_que_vieulx_tu_faire: 1 staves: too few to trust, left out
+Fva1001a-Missa_Ave_Maria-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Fva1001a-Missa_Ave_Maria-Kyrie: only 0 of 3 staves in time with it: left out
+Fva1001b-Missa_Ave_Maria-Gloria: 6 staves; the source's values the edition's; at the edition's pitch
+Fva1001b-Missa_Ave_Maria-Gloria: only 1 of 6 staves in time with it: left out
+Fva1001c-Missa_Ave_Maria-Credo: 6 staves; the source's values the edition's; at the edition's pitch
+Fva1001c-Missa_Ave_Maria-Credo: only 0 of 6 staves in time with it: left out
+Fva1001d-Missa_Ave_Maria-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Fva1001d-Missa_Ave_Maria-Sanctus: only 0 of 2 staves in time with it: left out
+Fva1001e-Missa_Ave_Maria-Agnus: 1 staves: too few to trust, left out
+Gas0101c-Missa_Ave_regina_celorum-Credo: 1 staves: too few to trust, left out
+Gas0102a-Missa_O_venus_bant-Kyrie: 5 staves; the source's values the edition's; at the edition's pitch
+Gas0102a-Missa_O_venus_bant-Kyrie: only 0 of 3 staves in time with it: left out
+Gas0102b-Missa_O_venus_bant-Gloria: 6 staves; the source's values the edition's; at the edition's pitch
+Gas0102b-Missa_O_venus_bant-Gloria: only 0 of 6 staves in time with it: left out
+Gas0102c-Missa_O_venus_bant-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Gas0102c-Missa_O_venus_bant-Credo: only 0 of 4 staves in time with it: left out
+Gas0102d-Missa_O_venus_bant-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Gas0102d-Missa_O_venus_bant-Sanctus: only 0 of 4 staves in time with it: left out
+Gas0102e-Missa_O_venus_bant-Agnus: 2 staves: too few to trust, left out
+Gas0103a-Missa_Princesse_damourettes-Kyrie: 2 staves: too few to trust, left out
+Gas0103b-Missa_Princesse_damourettes-Gloria: 1 staves: too few to trust, left out
+Gas0103c-Missa_Princesse_damourettes-Credo: 2 staves: too few to trust, left out
+Gas0103d-Missa_Princesse_damourettes-Sanctus: 6 staves; the source's values the edition's; at the edition's pitch
+Gas0103d-Missa_Princesse_damourettes-Sanctus: only 0 of 6 staves in time with it: left out
+Gas0103e-Missa_Princesse_damourettes-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Gas0103e-Missa_Princesse_damourettes-Agnus: only 0 of 5 staves in time with it: left out
+Gas0104a-Missa_Se_mieulx_ne_vient-Kyrie: 2 staves: too few to trust, left out
+Gas0104b-Missa_Se_mieulx_ne_vient-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0104b-Missa_Se_mieulx_ne_vient-Gloria: only 0 of 3 staves in time with it: left out
+Gas0104c-Missa_Se_mieulx_ne_vient-Credo: 2 staves: too few to trust, left out
+Gas0104e-Missa_Se_mieulx_ne_vient-Agnus: 1 staves: too few to trust, left out
+Gas0201a-Missa_brevis-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0201a-Missa_brevis-Kyrie: only 1 of 3 staves in time with it: left out
+Gas0201b-Missa_brevis-Gloria: 1 staves: too few to trust, left out
+Gas0201c-Missa_brevis-Credo: 1 staves: too few to trust, left out
+Gas0201d-Missa_brevis-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Gas0201d-Missa_brevis-Sanctus: only 2 of 4 staves in time with it: left out
+Gas0201e-Missa_brevis-Agnus: 2 staves: too few to trust, left out
+Gas0202a-Missa_Et_trop_penser-Kyrie: 8 staves; the source's values the edition's; at the edition's pitch
+Gas0202a-Missa_Et_trop_penser-Kyrie: only 0 of 8 staves in time with it: left out
+Gas0202b-Missa_Et_trop_penser-Gloria: 5 staves; the source's values the edition's; at the edition's pitch
+Gas0202b-Missa_Et_trop_penser-Gloria: only 1 of 5 staves in time with it: left out
+Gas0202c-Missa_Et_trop_penser-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Gas0202c-Missa_Et_trop_penser-Credo: only 0 of 4 staves in time with it: left out
+Gas0202d-Missa_Et_trop_penser-Sanctus: 1 staves: too few to trust, left out
+Gas0202e-Missa_Et_trop_penser-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0202e-Missa_Et_trop_penser-Agnus: only 0 of 3 staves in time with it: left out
+Gas0203a-Missa_Nas_tu_pas-Kyrie: 1 staves: too few to trust, left out
+Gas0203b-Missa_Nas_tu_pas-Gloria: 5 staves; the source's values the edition's; at the edition's pitch
+Gas0203b-Missa_Nas_tu_pas-Gloria: only 0 of 4 staves in time with it: left out
+Gas0203c-Missa_Nas_tu_pas-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Gas0203c-Missa_Nas_tu_pas-Credo: only 1 of 4 staves in time with it: left out
+Gas0203d-Missa_Nas_tu_pas-Sanctus: 2 staves: too few to trust, left out
+Gas0204a-Missa_Octavi_toni-Kyrie: 2 staves: too few to trust, left out
+Gas0204b-Missa_Octavi_toni-Gloria: 2 staves: too few to trust, left out
+Gas0204c-Missa_octavi_toni-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0204c-Missa_octavi_toni-Credo: only 0 of 3 staves in time with it: left out
+Gas0204e-Missa_Octavi_toni-Agnus: 1 staves: too few to trust, left out
+Gas0205-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Gas0205-Credo: only 0 of 4 staves in time with it: left out
+Gas0206-Credo_cardinale: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0206-Credo_cardinale: only 1 of 3 staves in time with it: left out
+Gas0301a-Ave_mundi_domina-Ave_mundi_domina: 2 staves: too few to trust, left out
+Gas0301c-Ave_mundi_domina-Salve_virgo_virginum: 2 staves: too few to trust, left out
+Gas0301e-Ave_mundi_dominia-Ave_regina_caelorum: 1 staves: too few to trust, left out
+Gas0301f-Ave_mundi_domina-Quem_terra_pontus: 1 staves: too few to trust, left out
+Gas0301h-Ave_mundi_domina-Fit_porta_Christi_pervia: 4 staves; the source's values the edition's; at the edition's pitch
+Gas0301h-Ave_mundi_domina-Fit_porta_Christi_pervia: only 0 of 2 staves in time with it: left out
+Gas0302a-Quam_pulchra_es-Quam_pulchra_es: 1 staves: too few to trust, left out
+Gas0302c-Quam_pulchra_es-Salve_virgo_salutata: 2 staves: too few to trust, left out
+Gas0302f-Quam_pulchra_es-O_Maria_clausus_hortus: 1 staves: too few to trust, left out
+Gas0302g-Quam_pulchra_es-Mater_patris_filia: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0302g-Quam_pulchra_es-Mater_patris_filia: only 0 of 3 staves in time with it: left out
+Gas0303a-In_honorem_sancti_spiritus-Spiritus_domini: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0303a-In_honorem_sancti_spiritus-Spiritus_domini: only 0 of 3 staves in time with it: left out
+Gas0303b-In_honorem_sancti_spiritus-Veni_sancte_spiritus: 1 staves: too few to trust, left out
+Gas0303d-In_honorem_sancti_spiritus-Confirma_hoc_deus: 5 staves; the source's values the edition's; at the edition's pitch
+Gas0303d-In_honorem_sancti_spiritus-Confirma_hoc_deus: only 1 of 5 staves in time with it: left out
+Gas0303e-In_honorem_sancti_spiritus-Loquebantur_variis_linguis: 9 staves; the source's values the edition's; at the edition's pitch
+Gas0303e-In_honorem_sancti_spiritus-Loquebantur_variis_linguis: only 2 of 8 staves in time with it: left out
+Gas0303e.2-In_honorem_sancti_spiritus-Sancti_spiritus_adsit_nobis: 2 staves: too few to trust, left out
+Gas0303f-In_honorem_sancti_spiritus-Factus_est_repente: 1 staves: too few to trust, left out
+Gas0401-Ave_domina_sancta_Maria: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0401-Ave_domina_sancta_Maria: only 0 of 3 staves in time with it: left out
+Gas0403-Ave_regina_celorum: 5 staves; the source's values the edition's; at the edition's pitch
+Gas0403-Ave_regina_celorum: only 0 of 5 staves in time with it: left out
+Gas0405-Virgo_maria_non_est_tibi_similis: 2 staves: too few to trust, left out
+Gas0407-Mater_digna_Dei: 1 staves: too few to trust, left out
+Gas0408-Ave_stella_matutina: 1 staves: too few to trust, left out
+Gas0410-O_pulcherrima_mulierum: 1 staves: too few to trust, left out
+Gas0412-Adonay_sanctissime_domine_deus: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0412-Adonay_sanctissime_domine_deus: only 0 of 3 staves in time with it: left out
+Gas0413-O_beate_Sebastiane: 2 staves: too few to trust, left out
+Gas0415-Ave_verum_corpus: 1 staves: too few to trust, left out
+Gas0418-Verbum_caro_factum_est: 1 staves: too few to trust, left out
+Gas0419-Dulcis_amica_Dei: 2 staves: too few to trust, left out
+Gas0420-Stabat_mater: 6 staves; the source's values the edition's; at the edition's pitch
+Gas0420-Stabat_mater: only 0 of 5 staves in time with it: left out
+Gas0501c-In_coena_Domini_Lectio_tertia: 1 staves: too few to trust, left out
+Gas0502-Magnificat_octavi_toni: 13 staves; the source's values the edition's; at the edition's pitch
+Gas0502-Magnificat_octavi_toni: only 0 of 12 staves in time with it: left out
+Gas0503-Bon_temps_Adieu_mes_amours: 1 staves: too few to trust, left out
+Gas0504.2-Que_fait_le_cocu_au_bois: 1 staves: too few to trust, left out
+Gas0505-Sans_regretz: 2 staves: too few to trust, left out
+Gas0506-La_stangetta: 6 staves; the source's values the edition's; at the edition's pitch
+Gas0506-La_stangetta: only 2 of 6 staves in time with it: left out
+Gas0507-O_Venus_bant: 4 staves; the source's values the edition's; at the edition's pitch
+Gas0507-O_Venus_bant: only 0 of 4 staves in time with it: left out
+Gas0508-Vray_dieu_quel_payne_messe: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0508-Vray_dieu_quel_payne_messe: only 2 of 3 staves in time with it: left out
+Gas0509-Jay_pris_amours_De_tous_biens_plaine: 3 staves; the source's values the edition's; at the edition's pitch
+Gas0509-Jay_pris_amours_De_tous_biens_plaine: only 0 of 3 staves in time with it: left out
+Isa1039-Credo_II: 5 staves; the source's values the edition's; at the edition's pitch
+Isa1039-Credo_II: only 0 of 5 staves in time with it: left out
+Isa1040-Credo_III: 12 staves; the source's values the edition's; at the edition's pitch
+Isa1040-Credo_III: only 0 of 12 staves in time with it: left out
+Isa1041-Credo_IV: 4 staves; the source's values the edition's; at the edition's pitch
+Isa1041-Credo_IV: only 0 of 4 staves in time with it: left out
+Isa3002-Alla_battaglia: 10 staves; the source's values the edition's; at the edition's pitch
+Isa3002-Alla_battaglia: only 1 of 10 staves in time with it: left out
+Jap3004-De_tous_biens_plaine: 16 staves; the source's values the edition's; at the edition's pitch
+Jap3005-Et_qui_la_dira__Dieu_gard_celle: 4 staves; the source's values the edition's; at the edition's pitch
+Jap3005-Et_qui_la_dira__Dieu_gard_celle: only 0 of 4 staves in time with it: left out
+Jap3007-Fortuna_dun_gran_tempo: 24 staves; the source's values the edition's; at the edition's pitch
+Jap3008-Hellas_quelle_est_a_mon_gre: 4 staves; the source's values the edition's; at the edition's pitch
+Jap3008-Hellas_quelle_est_a_mon_gre: only 0 of 4 staves in time with it: left out
+Jap3009-Il_est_de_bonne_heure_ne__Lhomme_arme: 13 staves; the source's values the edition's; at the edition's pitch
+Jap3011-Jay_pris_amours_I: 1 staves: too few to trust, left out
+Jap3013-Je_cuide__De_tous_biens_plaine: 2 staves: too few to trust, left out
+Jap3014-Loier_mi_fault: 19 staves; the source's values the edition's; at the edition's pitch
+Jap3015-Nenciozza_mia: 1 staves: too few to trust, left out
+Jap3016-Pour_passer_temps: 17 staves; the source's values the edition's; at the edition's pitch
+Jap3017-Prestes_le_moy: 28 staves; the source's values the edition's; at the edition's pitch
+Jap3018-Si_congie_pris: 4 staves; the source's values the edition's; at the edition's pitch
+Jap3018-Si_congie_pris: only 0 of 4 staves in time with it: left out
+Jap3021-Trois_filles_estoient: 1 staves: too few to trust, left out
+Jap3022-Vray_dieu_damours__Sancte_Iohanes_baptista__Ora_pro_nobis: 15 staves; the source's values the edition's; at the edition's pitch
+Jos0301a-Missa_Ave_maris_stella-Kyrie: 2 staves: too few to trust, left out
+Jos0301b-Missa_Ave_maris_stella-Gloria: 1 staves: too few to trust, left out
+Jos0301c-Missa_Ave_maris_stella-Credo: 1 staves: too few to trust, left out
+Jos0301d-Missa_Ave_maris_stella-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0301d-Missa_Ave_maris_stella-Sanctus: only 1 of 4 staves in time with it: left out
+Jos0301e-Missa_Ave_maris_stella-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0301e-Missa_Ave_maris_stella-Agnus: only 0 of 3 staves in time with it: left out
+Jos0302a-Missa_Da_pacem-Kyrie: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0302a-Missa_Da_pacem-Kyrie: only 1 of 6 staves in time with it: left out
+Jos0302b-Missa_Da_pacem-Gloria: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0302b-Missa_Da_pacem-Gloria: only 0 of 5 staves in time with it: left out
+Jos0302c-Missa_Da_pacem-Credo: 9 staves; the source's values the edition's; at the edition's pitch
+Jos0302c-Missa_Da_pacem-Credo: only 1 of 9 staves in time with it: left out
+Jos0302d-Missa_Da_pacem-Sanctus: 7 staves; the source's values the edition's; at the edition's pitch
+Jos0302d-Missa_Da_pacem-Sanctus: only 0 of 7 staves in time with it: left out
+Jos0302e-Missa_Da_pacem-Agnus: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0302e-Missa_Da_pacem-Agnus: only 0 of 6 staves in time with it: left out
+Jos0303a-Missa_De_beata_virgine-Kyrie: 2 staves: too few to trust, left out
+Jos0303b-Missa_De_beata_virgine-Gloria: 9 staves; the source's values the edition's; at the edition's pitch
+Jos0303b-Missa_De_beata_virgine-Gloria: only 0 of 9 staves in time with it: left out
+Jos0303c-Missa_De_beata_virgine-Credo: 1 staves: too few to trust, left out
+Jos0303d-Missa_De_beata_virgine-Sanctus: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0303d-Missa_De_beata_virgine-Sanctus: only 0 of 5 staves in time with it: left out
+Jos0303e-Missa_De_beata_virgine-Agnus: 2 staves: too few to trust, left out
+Jos0304b-Missa_Cum_iocunditate-Gloria: 1 staves: too few to trust, left out
+Jos0304c-Missa_Cum_iocunditate-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0304c-Missa_Cum_iocunditate-Credo: only 0 of 4 staves in time with it: left out
+Jos0304d-Missa_Cum_iocunditate-Sanctus: 8 staves; the source's values the edition's; at the edition's pitch
+Jos0304d-Missa_Cum_iocunditate-Sanctus: only 0 of 8 staves in time with it: left out
+Jos0401d-Missa_Ferialis-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0401d-Missa_Ferialis-Sanctus: only 0 of 3 staves in time with it: left out
+Jos0401e-Missa_Ferialis-Agnus: 1 staves: too few to trust, left out
+Jos0402a-Missa_Gaudeamus-Kyrie: 2 staves: too few to trust, left out
+Jos0402b-Missa_Gaudeamus-Gloria: 2 staves: too few to trust, left out
+Jos0402c-Missa_Gaudeamus-Credo: 7 staves; the source's values the edition's; at the edition's pitch
+Jos0402c-Missa_Gaudeamus-Credo: only 0 of 5 staves in time with it: left out
+Jos0402d-Missa_Gaudeamus-Sanctus: 2 staves: too few to trust, left out
+Jos0402e-Missa_Gaudeamus-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0402e-Missa_Gaudeamus-Agnus: only 0 of 3 staves in time with it: left out
+Jos0403b-Missa_Pange_lingua-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0403b-Missa_Pange_lingua-Gloria: only 0 of 3 staves in time with it: left out
+Jos0403c-Missa_Pange_lingua-Credo: 1 staves: too few to trust, left out
+Jos0403d-Missa_Pange_lingua-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0403d-Missa_Pange_lingua-Sanctus: only 0 of 3 staves in time with it: left out
+Jos0403e-Missa_Pange_lingua-Agnus: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0403e-Missa_Pange_lingua-Agnus: only 0 of 4 staves in time with it: left out
+Jos0404a-Missa_Pro_Defunctis-Introit: 1 staves: too few to trust, left out
+Jos0404b-Missa_Pro_Defunctis-Kyrie: 1 staves: too few to trust, left out
+Jos0404c-Missa_Pro_Defunctis-Gradual: 2 staves: too few to trust, left out
+Jos0405b-Missa_Sub_tuum_presidium-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0405b-Missa_Sub_tuum_presidium-Gloria: only 0 of 3 staves in time with it: left out
+Jos0405c-Missa_Sub_tuum_presidium-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0405c-Missa_Sub_tuum_presidium-Credo: only 1 of 3 staves in time with it: left out
+Jos0405d-Missa_Sub_tuum_presidium-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0405d-Missa_Sub_tuum_presidium-Sanctus: only 1 of 3 staves in time with it: left out
+Jos0406b-Missa_Veni_sancte_spiritus-Gloria: 2 staves: too few to trust, left out
+Jos0406c-Missa_Veni_sancte_spiritus-Credo: 1 staves: too few to trust, left out
+Jos0406d-Missa_Veni_sancte_spiritus-Sanctus: 1 staves: too few to trust, left out
+Jos0501a-Missa_Lami_Baudichon-Kyrie: 1 staves: too few to trust, left out
+Jos0501b-Missa_Lami_Baudichon-Gloria: 1 staves: too few to trust, left out
+Jos0501c-Missa_Lami_Baudichon-Credo: 2 staves: too few to trust, left out
+Jos0502a-Missa_Une_mousse_de_Biscaye-Kyrie: 8 staves; the source's values the edition's; at the edition's pitch
+Jos0502a-Missa_Une_mousse_de_Biscaye-Kyrie: only 0 of 8 staves in time with it: left out
+Jos0502b-Missa_Une_mousse_de_Biscaye-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0502b-Missa_Une_mousse_de_Biscaye-Gloria: only 0 of 4 staves in time with it: left out
+Jos0502c-Missa_Une_mousse_de_Biscaye-Credo: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0502c-Missa_Une_mousse_de_Biscaye-Credo: only 0 of 6 staves in time with it: left out
+Jos0602a-Missa_Lhomme_arme_sexti_toni-Kyrie: 1 staves: too few to trust, left out
+Jos0602b-Missa_Lhomme_arme_sexti_toni-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0602b-Missa_Lhomme_arme_sexti_toni-Gloria: only 1 of 4 staves in time with it: left out
+Jos0602c-Missa_Lhomme_arme_sexti_toni-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0602c-Missa_Lhomme_arme_sexti_toni-Credo: only 1 of 3 staves in time with it: left out
+Jos0602d-Missa_Lhomme_arme_sexti_toni-Sanctus: 2 staves: too few to trust, left out
+Jos0602e-Missa_Lhomme_arme_sexti_toni-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0602e-Missa_Lhomme_arme_sexti_toni-Agnus: only 2 of 5 staves in time with it: left out
+Jos0603a-Missa_Lhomme_arme_super_voces_musicales-Kyrie: 2 staves: too few to trust, left out
+Jos0603b-Missa_Lhomme_arme_super_voces_musicales-Gloria: 8 staves; the source's values the edition's; at the edition's pitch
+Jos0603b-Missa_Lhomme_arme_super_voces_musicales-Gloria: only 2 of 8 staves in time with it: left out
+Jos0603c-Missa_Lhomme_arme_super_voces_musicales-Credo: 9 staves; the source's values the edition's; at the edition's pitch
+Jos0603c-Missa_Lhomme_arme_super_voces_musicales-Credo: only 0 of 9 staves in time with it: left out
+Jos0603d-Missa_Lhomme_arme_super_voces_musicales-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0603d-Missa_Lhomme_arme_super_voces_musicales-Sanctus: only 0 of 4 staves in time with it: left out
+Jos0603e-Missa_Lhomme_arme_super_voces_musicales-Agnus: 2 staves: too few to trust, left out
+Jos0701a-Missa_Allez_regretz_I-Kyrie: 2 staves: too few to trust, left out
+Jos0701b-Missa_Allez_regretz_I-Gloria: 1 staves: too few to trust, left out
+Jos0701c-Missa_Allez_regretz_I-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0701c-Missa_Allez_regretz_I-Credo: only 0 of 4 staves in time with it: left out
+Jos0701d-Missa_Allez_regretz_I-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0701d-Missa_Allez_regretz_I-Sanctus: only 0 of 3 staves in time with it: left out
+Jos0702a-Missa_Allez_regretz_II-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0702a-Missa_Allez_regretz_II-Kyrie: only 0 of 3 staves in time with it: left out
+Jos0702c-Missa_Allez_regretz_II-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0702c-Missa_Allez_regretz_II-Credo: only 0 of 3 staves in time with it: left out
+Jos0702e-Missa_Allez_regretz_II-Agnus: 1 staves: too few to trust, left out
+Jos0703c-Missa_Dung_aultre_amer-Credo: 2 staves: too few to trust, left out
+Jos0703c.b-Missa_Dung_aultre_amer-Credo--Jena_31: 1 staves: too few to trust, left out
+Jos0703d-Missa_Dung_aultre_amer-Sanctus: 1 staves: too few to trust, left out
+Jos0801a-Missa_Faisant_regretz-Kyrie: 1 staves: too few to trust, left out
+Jos0801b-Missa_Faisant_regretz-Gloria: 2 staves: too few to trust, left out
+Jos0801c-Missa_Faisant_regretz-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0801c-Missa_Faisant_regretz-Credo: only 1 of 3 staves in time with it: left out
+Jos0801d-Missa_Faisant_regretz-Sanctus: 2 staves: too few to trust, left out
+Jos0801e-Missa_Faisant_regretz-Agnus: 2 staves: too few to trust, left out
+Jos0802b-Missa_Fortuna_desperata-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0802b-Missa_Fortuna_desperata-Gloria: only 0 of 4 staves in time with it: left out
+Jos0802d-Missa_Fortuna_desperata-Sanctus: 6 staves; the source's values the edition's; at the edition's pitch
+Jos0802d-Missa_Fortuna_desperata-Sanctus: only 0 of 5 staves in time with it: left out
+Jos0802e-Missa_Fortuna_desperata-Agnus: 1 staves: too few to trust, left out
+Jos0901a-Missa_Malheur_me_bat-Kyrie: 2 staves: too few to trust, left out
+Jos0901b-Missa_Malheur_me_bat-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0901b-Missa_Malheur_me_bat-Gloria: only 0 of 3 staves in time with it: left out
+Jos0901c-Missa_Malheur_me_bat-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0901c-Missa_Malheur_me_bat-Credo: only 0 of 3 staves in time with it: left out
+Jos0901d-Missa_Malheur_me_bat-Sanctus: 1 staves: too few to trust, left out
+Jos0901e-Missa_Malheur_me_bat-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Jos0901e-Missa_Malheur_me_bat-Agnus: only 0 of 5 staves in time with it: left out
+Jos0902a-Missa_Mon_seul_plaisir-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0902a-Missa_Mon_seul_plaisir-Kyrie: only 0 of 3 staves in time with it: left out
+Jos0902b-Missa_Mon_seul_plaisir-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0902b-Missa_Mon_seul_plaisir-Gloria: only 0 of 1 staves in time with it: left out
+Jos0902c-Missa_Mon_seul_plaisir-Credo: 1 staves: too few to trust, left out
+Jos0902d-Missa_Mon_seul_plaisir-Sanctus: 2 staves: too few to trust, left out
+Jos0903a-Missa_Di_dadi-Kyrie: 1 staves: too few to trust, left out
+Jos0903d-Missa_Di_dadi-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Jos0903d-Missa_Di_dadi-Sanctus: only 0 of 4 staves in time with it: left out
+Jos0904c-Missa_Rosina-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Jos0904c-Missa_Rosina-Credo: only 1 of 3 staves in time with it: left out
+Jos1001a-Missa_Mater_patris-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1001a-Missa_Mater_patris-Kyrie: only 0 of 3 staves in time with it: left out
+Jos1001c-Missa_Mater_patris-Credo: 6 staves; the source's values the edition's; at the edition's pitch
+Jos1001c-Missa_Mater_patris-Credo: only 1 of 6 staves in time with it: left out
+Jos1001d-Missa_Mater_patris-Sanctus: 2 staves: too few to trust, left out
+Jos1001e-Missa_Mater_patris-Agnus: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1001e-Missa_Mater_patris-Agnus: only 0 of 4 staves in time with it: left out
+Jos1002a-Missa_Missus_est_Gabriel_Angelus-Kyrie: 2 staves: too few to trust, left out
+Jos1002b-Missa_Missus_est_Gabriel_Angelus-Gloria: 1 staves: too few to trust, left out
+Jos1002c-Missa_Missus_est_Gabriel_Angelus-Credo: 1 staves: too few to trust, left out
+Jos1002d-Missa_Missus_est_Gabriel_Angelus-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1002d-Missa_Missus_est_Gabriel_Angelus-Sanctus: only 0 of 3 staves in time with it: left out
+Jos1002e-Missa_Missus_est_Gabriel_Angelus-Agnus: 2 staves: too few to trust, left out
+Jos1003b-Missa_Quem_dicunt_homines-Gloria: 2 staves: too few to trust, left out
+Jos1003c-Missa_Quem_dicunt_homines-Credo: 7 staves; the source's values the edition's; at the edition's pitch
+Jos1003c-Missa_Quem_dicunt_homines-Credo: only 2 of 7 staves in time with it: left out
+Jos1003d-Missa_Quem_dicunt_homines-Sanctus: 2 staves: too few to trust, left out
+Jos1003e-Missa_Quem_dicunt_homines-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1003e-Missa_Quem_dicunt_homines-Agnus: only 0 of 5 staves in time with it: left out
+Jos1101b-Missa_Hercules_dux_Ferrarie-Gloria: 1 staves: too few to trust, left out
+Jos1101c-Missa_Hercules_dux_Ferrarie-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1101c-Missa_Hercules_dux_Ferrarie-Credo: only 0 of 5 staves in time with it: left out
+Jos1101d-Missa_Hercules_dux_Ferrarie-Sanctus: 2 staves: too few to trust, left out
+Jos1101e-Missa_Hercules_dux_Ferrarie-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1101e-Missa_Hercules_dux_Ferrarie-Agnus: only 0 of 3 staves in time with it: left out
+Jos1102a-Missa_La_sol_fa_re_mi-Kyrie: 1 staves: too few to trust, left out
+Jos1102c-Missa_La_sol_fa_re_mi-Credo: 2 staves: too few to trust, left out
+Jos1102d-Missa_La_sol_fa_re_mi-Sanctus: 2 staves: too few to trust, left out
+Jos1102e-Missa_La_sol_fa_re_mi-Agnus: 1 staves: too few to trust, left out
+Jos1201a-Missa_Ad_fugam-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1201a-Missa_Ad_fugam-Kyrie: only 0 of 3 staves in time with it: left out
+Jos1201b-Missa_Ad_fugam-Gloria: 2 staves: too few to trust, left out
+Jos1201d.b-Missa_Ad_fugam-Sanctus-version_II: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1201d.b-Missa_Ad_fugam-Sanctus-version_II: only 1 of 3 staves in time with it: left out
+Jos1202b-Missa_Sine_nomine-Gloria: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1202b-Missa_Sine_nomine-Gloria: only 0 of 5 staves in time with it: left out
+Jos1202c-Missa_Sine_nomine-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1202c-Missa_Sine_nomine-Credo: only 0 of 3 staves in time with it: left out
+Jos1202d-Missa_Sine_nomine-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1202d-Missa_Sine_nomine-Sanctus: only 0 of 3 staves in time with it: left out
+Jos1202e-Missa_Sine_nomine-Agnus: 2 staves: too few to trust, left out
+Jos1301-Credo_Chascun_me_crie: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1301-Credo_Chascun_me_crie: only 0 of 4 staves in time with it: left out
+Jos1302-Credo_De_tous_biens_playne: 8 staves; the source's values the edition's; at the edition's pitch
+Jos1303-Credo_La_belle_se_siet: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1303-Credo_La_belle_se_siet: only 0 of 4 staves in time with it: left out
+Jos1304-Credo_Quarti_toni: 2 staves: too few to trust, left out
+Jos1305-Credo_Vilayge_I: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1305-Credo_Vilayge_I: only 0 of 2 staves in time with it: left out
+Jos1306-Credo_Vilayge_II: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1306-Credo_Vilayge_II: only 1 of 3 staves in time with it: left out
+Jos1307-Gloria_De_beata_virgine: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1307-Gloria_De_beata_virgine: only 0 of 5 staves in time with it: left out
+Jos1308-Gloria_De_beata_virgine: 1 staves: too few to trust, left out
+Jos1313-Et_incarnatus_est: 1 staves: too few to trust, left out
+Jos1314-Kyrie_Pascale: 2 staves: too few to trust, left out
+Jos1402-Benedicite_omnia_opera: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1402-Benedicite_omnia_opera: only 2 of 5 staves in time with it: left out
+Jos1403-Descendi_in_ortum_meum: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1403-Descendi_in_ortum_meum: only 0 of 4 staves in time with it: left out
+Jos1404-Dilectus_Deo_et_hominibus: 2 staves: too few to trust, left out
+Jos1406-Ecce_tu_pulchra_es: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1406-Ecce_tu_pulchra_es: only 0 of 3 staves in time with it: left out
+Jos1407-Lugebat_David_Absalon: 2 staves: too few to trust, left out
+Jos1408-Miserimini_mei: 2 staves: too few to trust, left out
+Jos1409-Planxit_autem_David: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1409-Planxit_autem_David: only 1 of 3 staves in time with it: left out
+Jos1410-Quam_pulchra_es: 1 staves: too few to trust, left out
+Jos1413-Si_dormiero: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1413-Si_dormiero: only 0 of 3 staves in time with it: left out
+Jos1414-Stetit_autem_Salomon: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1414-Stetit_autem_Salomon: only 0 of 4 staves in time with it: left out
+Jos1504-Beati_quorum_remisse_sunt: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1504-Beati_quorum_remisse_sunt: only 1 of 3 staves in time with it: left out
+Jos1505-Bonitatem_fecisti_cum_servo_tuo: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1505-Bonitatem_fecisti_cum_servo_tuo: only 0 of 4 staves in time with it: left out
+Jos1506-Cantate_Domino_canticum_novum: 1 staves: too few to trust, left out
+Jos1507-Celi_enarrant_gloriam_dei: 2 staves: too few to trust, left out
+Jos1508-Clamavi_ad_dominum_cum_tribularer: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1508-Clamavi_ad_dominum_cum_tribularer: only 0 of 4 staves in time with it: left out
+Jos1510-Conserva_me_domine: 2 staves: too few to trust, left out
+Jos1511-De_profundis_clamavi: 2 staves: too few to trust, left out
+Jos1512-De_profundis_clamavi: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1512-De_profundis_clamavi: only 1 of 3 staves in time with it: left out
+Jos1513-De_profundis_clamavi: 1 staves: too few to trust, left out
+Jos1514-De_profundis_clamavi: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1514-De_profundis_clamavi: only 0 of 3 staves in time with it: left out
+Jos1602-Deus_in_nomine_tuo: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1602-Deus_in_nomine_tuo: only 0 of 5 staves in time with it: left out
+Jos1604-Domine_dominus_noster: 1 staves: too few to trust, left out
+Jos1605-Domine_exaudi_orationem_meam: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1605-Domine_exaudi_orationem_meam: only 1 of 5 staves in time with it: left out
+Jos1606-Domine_ne_in_furore: 2 staves: too few to trust, left out
+Jos1607-Domine_ne_in_furore: 1 staves: too few to trust, left out
+Jos1608-Domine_ne_in_furore: 1 staves: too few to trust, left out
+Jos1609-Domine_ne_projicias_me: 2 staves: too few to trust, left out
+Jos1610-Domine_non_secundum_peccata: 1 staves: too few to trust, left out
+Jos1612-Domini_est_terra: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1612-Domini_est_terra: only 0 of 3 staves in time with it: left out
+Jos1701-Dominus_regnavit: 2 staves: too few to trust, left out
+Jos1702-Illumina_oculos: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1702-Illumina_oculos: only 0 of 3 staves in time with it: left out
+Jos1703-In_domino_confido: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1703-In_domino_confido: only 0 of 4 staves in time with it: left out
+Jos1704-In_exitu_Israel_de_Egypto: 6 staves; the source's values the edition's; at the edition's pitch
+Jos1704-In_exitu_Israel_de_Egypto: only 1 of 6 staves in time with it: left out
+Jos1707-Jubilate_Deo_omnis_terra: 1 staves: too few to trust, left out
+Jos1708-Judica_me_Deus: 2 staves: too few to trust, left out
+Jos1709-Lauda_Jerusalem_dominum: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1709-Lauda_Jerusalem_dominum: only 0 of 3 staves in time with it: left out
+Jos1711-Laudate_pueri_Dominum: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1711-Laudate_pueri_Dominum: only 0 of 4 staves in time with it: left out
+Jos1712-Letare_nova_Syon: 6 staves; the source's values the edition's; at the edition's pitch
+Jos1712-Letare_nova_Syon: only 0 of 6 staves in time with it: left out
+Jos1713-Levavi_oculos_meos: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1713-Levavi_oculos_meos: only 0 of 4 staves in time with it: left out
+Jos1714-Memor_esto_verbi_tui: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1714-Memor_esto_verbi_tui: only 0 of 3 staves in time with it: left out
+Jos1801-Mirabilia_testimonia_tua_Domine: 7 staves; the source's values the edition's; at the edition's pitch
+Jos1801-Mirabilia_testimonia_tua_Domine: only 0 of 6 staves in time with it: left out
+Jos1802-Mirabilia_testimonia_tua: 1 staves: too few to trust, left out
+Jos1803-Miserere_mei_deus: 6 staves; the source's values the edition's; at the edition's pitch
+Jos1803-Miserere_mei_deus: only 0 of 6 staves in time with it: left out
+Jos1804-Misericordias_domini: 7 staves; the source's values the edition's; at the edition's pitch
+Jos1804-Misericordias_domini: only 1 of 7 staves in time with it: left out
+Jos1805-Paratum_cor_meum: 9 staves; the source's values the edition's; at the edition's pitch
+Jos1805-Paratum_cor_meum: only 1 of 9 staves in time with it: left out
+Jos1806-Quam_dilecta_tabernacula: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1806-Quam_dilecta_tabernacula: only 0 of 3 staves in time with it: left out
+Jos1807-Qui_habitat_in_adjutorio_altissimi: 2 staves: too few to trust, left out
+Jos1809-Qui_regis_Israel: 4 staves; the source's values the edition's; at the edition's pitch
+Jos1809-Qui_regis_Israel: only 0 of 4 staves in time with it: left out
+Jos1811-Tribulatio_et_angustia: 1 staves: too few to trust, left out
+Jos1812-Usquequo_domine_oblivisceris_me: 1 staves: too few to trust, left out
+Jos1903-Factum_est_autem: 6 staves; the source's values the edition's; at the edition's pitch
+Jos1903-Factum_est_autem: only 0 of 5 staves in time with it: left out
+Jos1905-In_illo_tempore_assumpsit_Jesus: 2 staves: too few to trust, left out
+Jos1908-In_principio_erat_verbum: 2 staves: too few to trust, left out
+Jos1909-Inter_natos_mulierum: 10 staves; the source's values the edition's; at the edition's pitch
+Jos1909-Inter_natos_mulierum: only 0 of 10 staves in time with it: left out
+Jos1910-Inter_natos_mulierum: 5 staves; the source's values the edition's; at the edition's pitch
+Jos1910-Inter_natos_mulierum: only 0 of 5 staves in time with it: left out
+Jos1912-Lectio_actuum_apostolorum: 2 staves: too few to trust, left out
+Jos1913-Liber_generationis: 3 staves; the source's values the edition's; at the edition's pitch
+Jos1913-Liber_generationis: only 0 of 3 staves in time with it: left out
+Jos2001-Magnificat_Tertii_toni: 8 staves; the source's values the edition's; at the edition's pitch
+Jos2001-Magnificat_Tertii_toni: only 0 of 8 staves in time with it: left out
+Jos2004-Magnificat_Quarti_toni-Verse_6_Fecit_potentiam: 1 staves: too few to trust, left out
+Jos2005-Magnificat_septimi_toni: 8 staves; the source's values the edition's; at the edition's pitch
+Jos2005-Magnificat_septimi_toni: only 0 of 8 staves in time with it: left out
+Jos2006-Missus_est_Gabriel: 5 staves; the source's values the edition's; at the edition's pitch
+Jos2006-Missus_est_Gabriel: only 0 of 5 staves in time with it: left out
+Jos2007-Missus_est_Gabriel_angelus: 2 staves: too few to trust, left out
+Jos2008-Nunc_dimittis: 2 staves: too few to trust, left out
+Jos2009-Pater_noster: 2 staves: too few to trust, left out
+Jos2011-Responsum_acceperat_Simeon: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2011-Responsum_acceperat_Simeon: only 1 of 4 staves in time with it: left out
+Jos2016-Verbum_caro_factum_est: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2016-Verbum_caro_factum_est: only 0 of 3 staves in time with it: left out
+Jos2101-Ave_caro_Christi_cara: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2101-Ave_caro_Christi_cara: only 0 of 3 staves in time with it: left out
+Jos2102-Ave_verum_corpus: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2102-Ave_verum_corpus: only 0 of 6 staves in time with it: left out
+Jos2103-Ave_verum_corpus: 4 staves; the source's values the edition's; at the edition's pitch
+Jos2103-Ave_verum_corpus: only 0 of 4 staves in time with it: left out
+Jos2106-Magnus_es_tu_domine: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2106-Magnus_es_tu_domine: only 1 of 3 staves in time with it: left out
+Jos2107-O_admirabile_commercium: 4 staves; the source's values the edition's; at the edition's pitch
+Jos2107-O_admirabile_commercium: only 0 of 4 staves in time with it: left out
+Jos2108-O_bone_et_dulcis_domine__Pater_noster__Ave_Maria...benedicta_tu: 2 staves: too few to trust, left out
+Jos2109-O_bone_et_dulcissime_Jesu: 1 staves: too few to trust, left out
+Jos2203-Qui_velatus: 2 staves: too few to trust, left out
+Jos2204-Salve_sancta_facies: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2204-Salve_sancta_facies: only 0 of 3 staves in time with it: left out
+Jos2205-Tu_solus_qui_facis_mirabilia: 1 staves: too few to trust, left out
+Jos2206-Victimae_paschali_laudes__Dung_aultre_amer: 10 staves; the source's values the edition's; at the edition's pitch
+Jos2207-Victime_paschali_laudes: 8 staves; the source's values the edition's; at the edition's pitch
+Jos2207-Victime_paschali_laudes: only 1 of 8 staves in time with it: left out
+Jos2303-Ave_festiva_ferculis: 2 staves: too few to trust, left out
+Jos2304-Ave_Maria_..._benedicta_tu: 2 staves: too few to trust, left out
+Jos2307-Ave_Maria_..._virgo_serena: 2 staves: too few to trust, left out
+Jos2308-Ave_maris_stella: 1 staves: too few to trust, left out
+Jos2310-Ave_mundi_spes: 5 staves; the source's values the edition's; at the edition's pitch
+Jos2310-Ave_mundi_spes: only 0 of 5 staves in time with it: left out
+Jos2313-Benedicta_es_celorum: 4 staves; the source's values the edition's; at the edition's pitch
+Jos2313-Benedicta_es_celorum: only 0 of 4 staves in time with it: left out
+Jos2401-Celorum_decus: 1 staves: too few to trust, left out
+Jos2402-Gaude_virgo: 1 staves: too few to trust, left out
+Jos2403-Illibata_dei_virgo: 4 staves; the source's values the edition's; at the edition's pitch
+Jos2403-Illibata_dei_virgo: only 1 of 4 staves in time with it: left out
+Jos2404-Inviolata_integra_et_casta_es: 1 staves: too few to trust, left out
+Jos2405-Inviolata_integra_et_casta_es: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2405-Inviolata_integra_et_casta_es: only 0 of 6 staves in time with it: left out
+Jos2406-Mittit_ad_virginem: 2 staves: too few to trust, left out
+Jos2407-Nesciens_mater_virgo: 2 staves: too few to trust, left out
+Jos2409-O_virgo_prudentissima: 1 staves: too few to trust, left out
+Jos2501-Recordare_virgo_mater: 7 staves; the source's values the edition's; at the edition's pitch
+Jos2501-Recordare_virgo_mater: only 0 of 7 staves in time with it: left out
+Jos2502-Regina_celi_letare: 2 staves: too few to trust, left out
+Jos2504-Salve_regina: 1 staves: too few to trust, left out
+Jos2505-Salve_regina: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2505-Salve_regina: only 0 of 3 staves in time with it: left out
+Jos2506-Salve_regina: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2506-Salve_regina: only 0 of 6 staves in time with it: left out
+Jos2507-Sancta_Maria_virgo_virginum: 7 staves; the source's values the edition's; at the edition's pitch
+Jos2507-Sancta_Maria_virgo_virginum: only 0 of 7 staves in time with it: left out
+Jos2509-Stabat_mater__Comme_femme: 1 staves: too few to trust, left out
+Jos2510-Ut_Phebi_radiis__Ut_re_mi_fa_sol_la: 1 staves: too few to trust, left out
+Jos2511-Verbum_bonum_et_suave: 7 staves; the source's values the edition's; at the edition's pitch
+Jos2511-Verbum_bonum_et_suave: only 0 of 7 staves in time with it: left out
+Jos2512-Virgo_prudentissima: 2 staves: too few to trust, left out
+Jos2513-Virgo_salutiferi__Ave_Maria: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2513-Virgo_salutiferi__Ave_Maria: only 0 of 6 staves in time with it: left out
+Jos2514-Vultum_tuum_deprecabuntur: 9 staves; the source's values the edition's; at the edition's pitch
+Jos2601-Absolve_Quaesumus_Domine: 2 staves: too few to trust, left out
+Jos2602-Benedicta_sit_sancta_trinitas--Regensburg_76: 1 staves: too few to trust, left out
+Jos2604-Deus_pacis_reduxit: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2604-Deus_pacis_reduxit: only 1 of 3 staves in time with it: left out
+Jos2606-In_illo_tempore_Maria_Magdalena: 2 staves: too few to trust, left out
+Jos2608-O_admirabile_commercium__Verbum_caro_factum_est: 5 staves; the source's values the edition's; at the edition's pitch
+Jos2608-O_admirabile_commercium__Verbum_caro_factum_est: only 0 of 5 staves in time with it: left out
+Jos2610-Puer_natus_est_nobis: 1 staves: too few to trust, left out
+Jos2611-Queramus_cum_pastoribus: 1 staves: too few to trust, left out
+Jos2613-Sancta_trinitas: 4 staves; the source's values the edition's; at the edition's pitch
+Jos2613-Sancta_trinitas: only 0 of 4 staves in time with it: left out
+Jos2614-Sancti_Dei_omnes: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2614-Sancti_Dei_omnes: only 0 of 6 staves in time with it: left out
+Jos2615-Te_Deum: 9 staves; the source's values the edition's; at the edition's pitch
+Jos2615-Te_Deum: only 0 of 7 staves in time with it: left out
+Jos2616-Te_Deum_laudamus: 2 staves: too few to trust, left out
+Jos2618-Veni_sancte_spiritus: 2 staves: too few to trust, left out
+Jos2701-A_la_mort__Monstra_te_esse_matrem: 1 staves: too few to trust, left out
+Jos2703-Cela_sans_plus: 1 staves: too few to trust, left out
+Jos2705-Ce_povre_mendiant__Pauper_sum_ego: 1 staves: too few to trust, left out
+Jos2708-Entree_suis_en_grant_pensee: 4 staves; the source's values the edition's; at the edition's pitch
+Jos2708-Entree_suis_en_grant_pensee: only 0 of 4 staves in time with it: left out
+Jos2709-Et_trop_penser: 1 staves: too few to trust, left out
+Jos2710-Fors_seulement_I: 5 staves; the source's values the edition's; at the edition's pitch
+Jos2710-Fors_seulement_I: only 0 of 5 staves in time with it: left out
+Jos2711-Fortuna_desperata: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2714-Helas_que_pourra: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2714-Helas_que_pourra: only 0 of 6 staves in time with it: left out
+Jos2715-Ile_fantazies_de_Joskin: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2715-Ile_fantazies_de_Joskin: only 1 of 3 staves in time with it: left out
+Jos2720-La_belle_se_siet: 1 staves: too few to trust, left out
+Jos2721-La_Bernardina: 13 staves; the source's values the edition's; at the edition's pitch
+Jos2722-La_plus_des_plus: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2722-La_plus_des_plus: only 1 of 6 staves in time with it: left out
+Jos2725-Marguerite: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2725-Marguerite: only 0 of 3 staves in time with it: left out
+Jos2726-Mes_pensees: 5 staves; the source's values the edition's; at the edition's pitch
+Jos2726-Mes_pensees: only 0 of 5 staves in time with it: left out
+Jos2728-Navez_point_veu_mal_assenee: 2 staves: too few to trust, left out
+Jos2729-O_Venus_bant: 1 staves: too few to trust, left out
+Jos2730-Pensif_mari: 1 staves: too few to trust, left out
+Jos2731-Petite_camusette: 2 staves: too few to trust, left out
+Jos2732-Quant_je_vous_voye: 1 staves: too few to trust, left out
+Jos2733-Que_vous_ma_dame__In_pace: 9 staves; the source's values the edition's; at the edition's pitch
+Jos2734-Si_jay_perdu_mon_amy: 4 staves; the source's values the edition's; at the edition's pitch
+Jos2734-Si_jay_perdu_mon_amy: only 0 of 3 staves in time with it: left out
+Jos2735-Si_jeusse_Marion: 4 staves; the source's values the edition's; at the edition's pitch
+Jos2735-Si_jeusse_Marion: only 0 of 4 staves in time with it: left out
+Jos2736-Vray_dieu_damour: 2 staves: too few to trust, left out
+Jos2801-A_lheure: 16 staves; the source's values the edition's; at the edition's pitch
+Jos2803-Adieu_mes_amours: 1 staves: too few to trust, left out
+Jos2806-Bergerette_savoysienne: 1 staves: too few to trust, left out
+Jos2809-De_tous_biens_plaine: 6 staves; the source's values the edition's; at the edition's pitch
+Jos2811-Dulces_exuviae: 2 staves: too few to trust, left out
+Jos2812-El_grillo: 2 staves: too few to trust, left out
+Jos2813-En_lombre_dung_buissonnet: 5 staves; the source's values the edition's; at the edition's pitch
+Jos2815-Fama_malum: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2815-Fama_malum: only 0 of 3 staves in time with it: left out
+Jos2816-Fors_seulement_II: 23 staves; the source's values the edition's; at the edition's pitch
+Jos2818-In_te_domine_speravi: 2 staves: too few to trust, left out
+Jos2820-Je_sey_bien_dire: 12 staves; the source's values the edition's; at the edition's pitch
+Jos2822-Le_villain: 2 staves: too few to trust, left out
+Jos2824-Lourdault_Lourdault: 3 staves; the source's values the edition's; at the edition's pitch
+Jos2824-Lourdault_Lourdault: only 0 of 3 staves in time with it: left out
+Jos2826-Mon_seul_plaisir: 1 staves: too few to trust, left out
+Jos2827-Plus_nestes_ma_maistresse: 2 staves: too few to trust, left out
+Jos2829-Qui_belles_amours: 2 staves: too few to trust, left out
+Jos2831-Se_congie_prens: 1 staves: too few to trust, left out
+Jos2834-Tous_les_regretz: 1 staves: too few to trust, left out
+Jos2835-Une_musque_de_Biscaye: 9 staves; the source's values the edition's; at the edition's pitch
+Jos2836-Vive_le_roy: 16 staves; the source's values the edition's; at the edition's pitch
+Jos2838-Textless_piece_3: 2 staves: too few to trust, left out
+Jos2839-Textless_piece_4: 1 staves: too few to trust, left out
+Jos2840-Fors_seulement_III: 1 staves: too few to trust, left out
+Jos2909-Incessament_mon_povre: 2 staves: too few to trust, left out
+Jos2910-Je_me_complains: 1 staves: too few to trust, left out
+Jos2912-La_Spagna: 5 staves; the source's values the edition's; at the edition's pitch
+Jos2912-La_Spagna: only 1 of 5 staves in time with it: left out
+Jos2918-Nymphes_des_bois__Requiem: 1 staves: too few to trust, left out
+Jos2919-Parfons_regretz: 2 staves: too few to trust, left out
+Jos3004-Fors_seulement--Bologna_142_fragment: 1 staves: too few to trust, left out
+Jos3005-Jay_bien_cause_de_lamenter: 1 staves: too few to trust, left out
+Jos3007-Petite_camusette: 1 staves: too few to trust, left out
+Jos3010-Se_congie_prens: 1 staves: too few to trust, left out
+Jos3012-Tenez_moy_en_voz_bras: 1 staves: too few to trust, left out
+Jos3017-Il_nest_plaisir: 5 staves; the source's values the edition's; at the edition's pitch
+Jos3017-Il_nest_plaisir: only 0 of 5 staves in time with it: left out
+Jos9901b-Missa_Mi_mi-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Jos9901b-Missa_Mi_mi-Gloria: only 0 of 3 staves in time with it: left out
+Jos9901c-Missa_Mi_mi-Credo: 2 staves: too few to trust, left out
+Jos9901d-Missa_Mi_mi-Sanctus: 7 staves; the source's values the edition's; at the edition's pitch
+Jos9901d-Missa_Mi_mi-Sanctus: only 1 of 7 staves in time with it: left out
+Jos9901e-Missa_Mi_mi-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Jos9901e-Missa_Mi_mi-Agnus: only 1 of 3 staves in time with it: left out
+Jos9903-Regina_celi_letare: 2 staves: too few to trust, left out
+Jos9906-Missa_Inviolata_Osanna: 1 staves: too few to trust, left out
+Jos9913-Descendi_in_ortum_meum--secunda_pars_of_Anima_mea_liquefacta_est: 5 staves; the source's values the edition's; at the edition's pitch
+Jos9913-Descendi_in_ortum_meum--secunda_pars_of_Anima_mea_liquefacta_est: only 0 of 5 staves in time with it: left out
+Jos9919-Si_bibero: 1 staves: too few to trust, left out
+Jos9922-Pleni_Comment_peult: 1 staves: too few to trust, left out
+Jos9923-Verbum_bonum: 5 staves; the source's values the edition's; at the edition's pitch
+Jos9923-Verbum_bonum: only 0 of 5 staves in time with it: left out
+Mar1001b-Missa_Cela_sans_plus-Gloria: 5 staves; the source's values the edition's; at the edition's pitch
+Mar1001b-Missa_Cela_sans_plus-Gloria: only 0 of 5 staves in time with it: left out
+Mar1001c-Missa_Cela_sans_plus-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Mar1001c-Missa_Cela_sans_plus-Credo: only 0 of 2 staves in time with it: left out
+Mar1001d-Missa_Cela_sans_plus-Sanctus: 1 staves: too few to trust, left out
+Mar1002b-Missa_Coda_di_pavon-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Mar1002b-Missa_Coda_di_pavon-Gloria: only 1 of 2 staves in time with it: left out
+Mar1002d-Missa_Coda_di_pavon-Sanctus: 1 staves: too few to trust, left out
+Mar1003a-Missa_Cucu-Kyrie: 4 staves; the source's values the edition's; at the edition's pitch
+Mar1003a-Missa_Cucu-Kyrie: only 0 of 4 staves in time with it: left out
+Mar1003b-Missa_Cucu-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Mar1003b-Missa_Cucu-Gloria: only 0 of 4 staves in time with it: left out
+Mar1003c-Missa_Cucu-Credo: 2 staves: too few to trust, left out
+Mar1003e-Missa_Cucu-Agnus: 2 staves: too few to trust, left out
+Mar1004c-Missa_Dio_te_salvi_Gotterello-Credo: 1 staves: too few to trust, left out
+Mar1004d-Missa_Dio_te_salvi_Gotterello-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Mar1004d-Missa_Dio_te_salvi_Gotterello-Sanctus: only 0 of 3 staves in time with it: left out
+Mar1004e-Missa_Dio_te_salvi_Gotterello-Agnus: 2 staves: too few to trust, left out
+Mar1007e-Missa_In_feuers_hitz-Agnus: 1 staves: too few to trust, left out
+Mar1009c-Missa_La_Martinella-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Mar1009c-Missa_La_Martinella-Credo: only 0 of 5 staves in time with it: left out
+Mar1009d-Missa_La_Martinella-Sanctus: 2 staves: too few to trust, left out
+Mar1010a-Missa_Ma_bouche_rit-Kyrie: 1 staves: too few to trust, left out
+Mar1010b-Missa_Ma_bouche_rit-Gloria: 1 staves: too few to trust, left out
+Mar1010c-Missa_Ma_bouche_rit-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Mar1010c-Missa_Ma_bouche_rit-Credo: only 0 of 3 staves in time with it: left out
+Mar2001-Ad_Dominum_cum_tribularer: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2001-Ad_Dominum_cum_tribularer: only 0 of 3 staves in time with it: left out
+Mar2002-Ad_te_levavi: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2002-Ad_te_levavi: only 0 of 3 staves in time with it: left out
+Mar2006-Ave_maris_stella: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2006-Ave_maris_stella: only 0 of 3 staves in time with it: left out
+Mar2007-Beati_omnes: 2 staves: too few to trust, left out
+Mar2008-Beatus_vir: 2 staves: too few to trust, left out
+Mar2009-Benedictus_dominus_deus_Israel: 4 staves; the source's values the edition's; at the edition's pitch
+Mar2009-Benedictus_dominus_deus_Israel: only 0 of 4 staves in time with it: left out
+Mar2010-Benedictus_dominus_deus_meus: 2 staves: too few to trust, left out
+Mar2014-Confitebor_tibi: 5 staves; the source's values the edition's; at the edition's pitch
+Mar2014-Confitebor_tibi: only 0 of 5 staves in time with it: left out
+Mar2015-Confitemini_domino: 1 staves: too few to trust, left out
+Mar2016-Conserva_me_domine: 4 staves; the source's values the edition's; at the edition's pitch
+Mar2016-Conserva_me_domine: only 0 of 4 staves in time with it: left out
+Mar2017-Credidi_propter_quod_locutus: 2 staves: too few to trust, left out
+Mar2018-Cum_invocarem: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2018-Cum_invocarem: only 0 of 3 staves in time with it: left out
+Mar2019-Da_pacem_domine: 1 staves: too few to trust, left out
+Mar2022-Deus_in_nomine_tuo: 1 staves: too few to trust, left out
+Mar2028-Dilexi_quoniam: 1 staves: too few to trust, left out
+Mar2029-Dixit_dominus: 1 staves: too few to trust, left out
+Mar2031-Domine_non_est_exaltatum: 1 staves: too few to trust, left out
+Mar2033-Domine_clamavi_ad_te: 1 staves: too few to trust, left out
+Mar2036-Domine_non_secundum: 4 staves; the source's values the edition's; at the edition's pitch
+Mar2036-Domine_non_secundum: only 0 of 4 staves in time with it: left out
+Mar2040-Domini_est_terra: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2040-Domini_est_terra: only 0 of 3 staves in time with it: left out
+Mar2046-Exaltabo_te: 1 staves: too few to trust, left out
+Mar2047-Exaltabo_te_domine: 4 staves; the source's values the edition's; at the edition's pitch
+Mar2047-Exaltabo_te_domine: only 0 of 4 staves in time with it: left out
+Mar2049-Exultet_celum_laudibus: 1 staves: too few to trust, left out
+Mar2051-In_convertendo: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2051-In_convertendo: only 0 of 3 staves in time with it: left out
+Mar2057-Judica_me_deus: 1 staves: too few to trust, left out
+Mar2058-Letatus_sum: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2058-Letatus_sum: only 0 of 3 staves in time with it: left out
+Mar2060-Lauda_Jerusalem: 4 staves; the source's values the edition's; at the edition's pitch
+Mar2060-Lauda_Jerusalem: only 0 of 4 staves in time with it: left out
+Mar2063-Laudate_dominum_quoniam_bonus_est: 1 staves: too few to trust, left out
+Mar2064-Laudate_nomen_domini: 2 staves: too few to trust, left out
+Mar2065-Laudate-pueri: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2065-Laudate-pueri: only 0 of 3 staves in time with it: left out
+Mar2067-Levavi_oculos_meos: 1 staves: too few to trust, left out
+Mar2074-Memento_domine_David: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2074-Memento_domine_David: only 1 of 3 staves in time with it: left out
+Mar2075-Miserere_mei_deus: 4 staves; the source's values the edition's; at the edition's pitch
+Mar2075-Miserere_mei_deus: only 0 of 4 staves in time with it: left out
+Mar2076-Nisi_dominus: 1 staves: too few to trust, left out
+Mar2077-Nisi_quia_dominus: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2077-Nisi_quia_dominus: only 0 of 3 staves in time with it: left out
+Mar2078-Notus_in_Judea_deus: 2 staves: too few to trust, left out
+Mar2079-O_beate_Sebastiane: 4 staves; the source's values the edition's; at the edition's pitch
+Mar2079-O_beate_Sebastiane: only 0 of 4 staves in time with it: left out
+Mar2080-O_intemerata: 2 staves: too few to trust, left out
+Mar2083-Qui_confidunt: 1 staves: too few to trust, left out
+Mar2088-Super_flumina_Babilonis: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2088-Super_flumina_Babilonis: only 0 of 3 staves in time with it: left out
+Mar2091-Vexilla_regis: 6 staves; the source's values the edition's; at the edition's pitch
+Mar2091-Vexilla_regis: only 1 of 6 staves in time with it: left out
+Mar2095-Perfunde_celi_rore: 4 staves; the source's values the edition's; at the edition's pitch
+Mar2095-Perfunde_celi_rore: only 0 of 4 staves in time with it: left out
+Mar2096-Tibi_Christe: 3 staves; the source's values the edition's; at the edition's pitch
+Mar2096-Tibi_Christe: only 0 of 3 staves in time with it: left out
+Mar3002-Cela_sans_plus: 1 staves: too few to trust, left out
+Mar3004.a-Des_biens_damours: 2 staves: too few to trust, left out
+Mar3005-Fault_il_que_heur_soye: 29 staves; the source's values the edition's; at the edition's pitch
+Mar3006-Fortuna_desperata: 2 staves: too few to trust, left out
+Mar3007-Fortuna_dun_gran_tempo: 1 staves: too few to trust, left out
+Mar3009-Fuge_la_morie: 2 staves: too few to trust, left out
+Mar3011-Il_est_tel: 1 staves: too few to trust, left out
+Mar3012-Il_est_tousjours: 1 staves: too few to trust, left out
+Mar3014-Je_remerchi_dieu: 1 staves: too few to trust, left out
+Mar3015-Jespoir_mieulx: 2 staves: too few to trust, left out
+Mar3016-La_fleur_de_biaulte: 20 staves; the source's values the edition's; at the edition's pitch
+Mar3019-Le_pouverte: 1 staves: too few to trust, left out
+Mar3020-Nenciozza_mia: 12 staves; the source's values the edition's; at the edition's pitch
+Mar3021-Non_per_la: 4 staves; the source's values the edition's; at the edition's pitch
+Mar3021-Non_per_la: only 0 of 4 staves in time with it: left out
+Mar3032-Textless_I_Fa_mi_re_ut_re: 12 staves; the source's values the edition's; at the edition's pitch
+Obr1001c-Missa_Adieu_mes_amours-Credo: 7 staves; the source's values the edition's; at the edition's pitch
+Obr1001c-Missa_Adieu_mes_amours-Credo: only 2 of 7 staves in time with it: left out
+Obr1001d-Missa_Adieu_mes_amours-Sanctus: 1 staves: too few to trust, left out
+Obr1001e-Missa_Adieu_mes_amours-Agnus: 1 staves: too few to trust, left out
+Obr1002a-Missa_Ave_regina_celorum-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Obr1002a-Missa_Ave_regina_celorum-Kyrie: only 0 of 3 staves in time with it: left out
+Obr1002b-Missa_Ave_regina_celorum-Gloria: 7 staves; the source's values the edition's; at the edition's pitch
+Obr1002b-Missa_Ave_regina_celorum-Gloria: only 1 of 7 staves in time with it: left out
+Obr1002c-Missa_Ave_regina_celorum-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Obr1002c-Missa_Ave_regina_celorum-Credo: only 0 of 2 staves in time with it: left out
+Obr1002d-Missa_Ave_regina_celorum-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Obr1002d-Missa_Ave_regina_celorum-Sanctus: only 0 of 3 staves in time with it: left out
+Obr1002e-Missa_Ave_regina_celorum-Agnus: 4 staves; the source's values the edition's; at the edition's pitch
+Obr1002e-Missa_Ave_regina_celorum-Agnus: only 0 of 4 staves in time with it: left out
+Obr1007a-Missa_De_Sancto_Martino-Kyrie: 1 staves: too few to trust, left out
+Obr2010-Factor_orbis__Veni_domine: 2 staves: too few to trust, left out
+Obr2012-Inter_preclarissimas_virtutes: 2 staves: too few to trust, left out
+Obr2018-Mille_quingentis__Requiem: 6 staves; the source's values the edition's; at the edition's pitch
+Obr2018-Mille_quingentis__Requiem: only 0 of 4 staves in time with it: left out
+Obr2028-Salve_crux: 3 staves; the source's values the edition's; at the edition's pitch
+Obr2028-Salve_crux: only 0 of 3 staves in time with it: left out
+Oke1001c-Kyrie_Gloria_Credo_Sine_nomine-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1001c-Kyrie_Gloria_Credo_Sine_nomine-Credo: only 0 of 3 staves in time with it: left out
+Oke1003c-Missa_Caput-Credo: 1 staves: too few to trust, left out
+Oke1003e-Missa_Caput-Agnus: 1 staves: too few to trust, left out
+Oke1004.1a-Missa_Cuiusvis_toni-Kyrie-on_D: 1 staves: too few to trust, left out
+Oke1004.1b-Missa_Cuiusvis_toni-Gloria-on_D: 1 staves: too few to trust, left out
+Oke1004.1d-Missa_Cuiusvis_toni-Sanctus-on_D: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1004.1d-Missa_Cuiusvis_toni-Sanctus-on_D: only 1 of 3 staves in time with it: left out
+Oke1004.1e-Missa_Cuiusvis_toni-Agnus-on_D: 1 staves: too few to trust, left out
+Oke1004.3c-Missa_Cuiusvis_toni-Credo-on_F: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1004.3c-Missa_Cuiusvis_toni-Credo-on_F: only 0 of 3 staves in time with it: left out
+Oke1005b-Missa_De_plus_en_plus-Gloria: 1 staves: too few to trust, left out
+Oke1005c-Missa_De_plus_en_plus-Credo: 1 staves: too few to trust, left out
+Oke1006a-Missa_Ecce_ancilla_domini-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1006a-Missa_Ecce_ancilla_domini-Kyrie: only 0 of 3 staves in time with it: left out
+Oke1006b-Missa_Ecce_ancilla_domini-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1006b-Missa_Ecce_ancilla_domini-Gloria: only 0 of 3 staves in time with it: left out
+Oke1006c-Missa_Ecce_ancilla_domini-Credo: 2 staves: too few to trust, left out
+Oke1006d-Missa_Ecce_ancilla_domini-Sanctus: 2 staves: too few to trust, left out
+Oke1007a-Missa_Fors_seulement-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1007b-Missa_Fors_seulement-Gloria: 8 staves; the source's values the edition's; at the edition's pitch
+Oke1007c-Missa_Fors_seulement-Credo: 2 staves: too few to trust, left out
+Oke1008b-Missa_Lhomme_arme-Gloria: 1 staves: too few to trust, left out
+Oke1008c-Missa_Lhomme_arme-Credo: 2 staves: too few to trust, left out
+Oke1008d-Missa_Lhomme_arme-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1008d-Missa_Lhomme_arme-Sanctus: only 0 of 3 staves in time with it: left out
+Oke1010b-Missa_Mi_mi-Gloria: 2 staves: too few to trust, left out
+Oke1010c-Missa_Mi_mi-Credo: 2 staves: too few to trust, left out
+Oke1011c-Missa_Prolationum-Credo: 2 staves: too few to trust, left out
+Oke1011d-Missa_Prolationum-Sanctus: 2 staves: too few to trust, left out
+Oke1012b-Missa_Quinti_toni-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1012b-Missa_Quinti_toni-Gloria: only 1 of 3 staves in time with it: left out
+Oke1012d-Missa_Quinti_toni-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1012d-Missa_Quinti_toni-Sanctus: only 0 of 3 staves in time with it: left out
+Oke1012e-Missa_Quinti_toni-Agnus: 1 staves: too few to trust, left out
+Oke1013a-Requiem-Introit: 1 staves: too few to trust, left out
+Oke1013b-Requiem-Kyrie: 1 staves: too few to trust, left out
+Oke1013c-Requiem-Gradual_Si_ambulem: 3 staves; the source's values the edition's; at the edition's pitch
+Oke1013c-Requiem-Gradual_Si_ambulem: only 0 of 3 staves in time with it: left out
+Oke1013e-Requiem-Offertory_Domine_Jesu_Christe: 2 staves: too few to trust, left out
+Oke1014-Credo_Village: 5 staves; the source's values the edition's; at the edition's pitch
+Oke1014-Credo_Village: only 1 of 5 staves in time with it: left out
+Oke2001-Alma_redemptoris_mater: 2 staves: too few to trust, left out
+Oke3001-Aultre_Venus: 1 staves: too few to trust, left out
+Oke3004-Fors_seullement_contre: 2 staves: too few to trust, left out
+Oke3005-Fors_seulement_lattente: 4 staves; the source's values the edition's; at the edition's pitch
+Oke3005-Fors_seulement_lattente: only 1 of 4 staves in time with it: left out
+Oke3007-Je_nay_dueil: 8 staves; the source's values the edition's; at the edition's pitch
+Oke3007.2-Je_nay_dueil: 6 staves; the source's values the edition's; at the edition's pitch
+Oke3008-La_despourveue: 1 staves: too few to trust, left out
+Oke3009-Lautre_dantan: 2 staves: too few to trust, left out
+Oke3015-Prenez_sur_moy: 5 staves; the source's values the edition's; at the edition's pitch
+Oke3018-Ques_mi_vida: 1 staves: too few to trust, left out
+Oke3019-Selle_mamera__Petite_camusette: 14 staves; the source's values the edition's; at the edition's pitch
+Oke3027-Permanent_vierge__Pulchra_es__Sancta_Dei_genitrix: 2 staves: too few to trust, left out
+Ort1001a-Missa_Dominicalis-Kyrie: 2 staves: too few to trust, left out
+Ort1001c-Missa_Dominicalis-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Ort1001c-Missa_Dominicalis-Credo: only 0 of 3 staves in time with it: left out
+Ort1001d-Missa_Dominicalis-Sanctus: 1 staves: too few to trust, left out
+Ort1001e-Missa_Dominicalis-Agnus: 2 staves: too few to trust, left out
+Ort1002b-Missa_Jay_pris_amours-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Ort1002b-Missa_Jay_pris_amours-Gloria: only 0 of 3 staves in time with it: left out
+Ort1002c-Missa_Jay_pris_amours-Credo-first_setting: 3 staves; the source's values the edition's; at the edition's pitch
+Ort1002c-Missa_Jay_pris_amours-Credo-first_setting: only 0 of 3 staves in time with it: left out
+Ort1002c.b-Missa_Jay_pris_amours-Credo-second_setting: 2 staves: too few to trust, left out
+Ort1002d-Missa_Jay_pris_amours-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Ort1002d-Missa_Jay_pris_amours-Sanctus: only 0 of 4 staves in time with it: left out
+Ort1002e-Missa_Jay_pris_amours-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Ort1002e-Missa_Jay_pris_amours-Agnus: only 0 of 3 staves in time with it: left out
+Ort1003b-Missa_La_belle_se_siet-Gloria: 1 staves: too few to trust, left out
+Ort1003c-Missa_La_belle_se_siet-Credo: 8 staves; the source's values the edition's; at the edition's pitch
+Ort1003c-Missa_La_belle_se_siet-Credo: only 0 of 8 staves in time with it: left out
+Ort1003d-Missa_La_belle_se_siet-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Ort1003d-Missa_La_belle_se_siet-Sanctus: only 0 of 4 staves in time with it: left out
+Ort1003e-Missa_La_belle_se_siet-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Ort1003e-Missa_La_belle_se_siet-Agnus: only 0 of 5 staves in time with it: left out
+Ort1005c-Missa_Mi_mi-Credo-Missa_Petite_camusette: 1 staves: too few to trust, left out
+Ort1005d-Missa_Mi_mi-Sanctus-Missa_Petite_camusette: 2 staves: too few to trust, left out
+Ort1005e-Missa_Mi_mi-Agnus-Missa_Petite_camusette: 1 staves: too few to trust, left out
+Ort1006c-Missa_Ad_fugam-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Ort1006c-Missa_Ad_fugam-Credo: only 0 of 4 staves in time with it: left out
+Ort1006d-Missa_Ad_fugam-Sanctus: 2 staves: too few to trust, left out
+Ort1006e-Missa_Ad_fugam-Agnus: 1 staves: too few to trust, left out
+Ort1007-Kyrie_De_beata_virgine: 1 staves: too few to trust, left out
+Ort1008-Credo_Le_serviteur: 1 staves: too few to trust, left out
+Ort2002-Ave_Maria_mater_gratie: 1 staves: too few to trust, left out
+Ort2004-Domine_non_secundum_peccata_nostra: 3 staves; the source's values the edition's; at the edition's pitch
+Ort2004-Domine_non_secundum_peccata_nostra: only 0 of 3 staves in time with it: left out
+Ort2005-Lamentatio_Jeremie_prophete: 3 staves; the source's values the edition's; at the edition's pitch
+Ort2005-Lamentatio_Jeremie_prophete: only 0 of 3 staves in time with it: left out
+Ort2006-Lucis_creator_optime: 2 staves: too few to trust, left out
+Ort2008-Salve_regis_mater_sanctissima__Hic_est_sacerdos: 4 staves; the source's values the edition's; at the edition's pitch
+Ort2008-Salve_regis_mater_sanctissima__Hic_est_sacerdos: only 0 of 2 staves in time with it: left out
+Ort2010-Descendi_in_ortum_meum: 2 staves: too few to trust, left out
+Ort3002-Dulces_exuvie: 1 staves: too few to trust, left out
+Ort3004-Fors_seulement: 3 staves; the source's values the edition's; at the edition's pitch
+Ort3004-Fors_seulement: only 1 of 3 staves in time with it: left out
+Ort3005-Je_ne_suis_poinct: 8 staves; the source's values the edition's; at the edition's pitch
+Ort3008-Si_jay_perdu_mon_amy: 1 staves: too few to trust, left out
+Ort3009-Venus_tu_ma_pris: 1 staves: too few to trust, left out
+Pip1004a-Missa_Fors_seulement-Kyrie: 1 staves: too few to trust, left out
+Pip1004b-Missa_Fors_seulement-Gloria: 1 staves: too few to trust, left out
+Pip1004d-Missa_Fors_seulement-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Pip1004d-Missa_Fors_seulement-Sanctus: only 0 of 3 staves in time with it: left out
+Pip1004e-Missa_Fors_seulement-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Pip1004e-Missa_Fors_seulement-Agnus: only 0 of 3 staves in time with it: left out
+Rue1001b-Missa_Alleluia-Gloria: 2 staves: too few to trust, left out
+Rue1002b-Missa_Almana-Gloria: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1002b-Missa_Almana-Gloria: only 0 of 5 staves in time with it: left out
+Rue1002d-Missa_Almana-Sanctus: 1 staves: too few to trust, left out
+Rue1002e-Missa_Almana-Agnus: 2 staves: too few to trust, left out
+Rue1003a-Missa_Assumpta_est_Maria-Kyrie: 1 staves: too few to trust, left out
+Rue1003b-Missa_Assumpta_est_Maria-Gloria: 2 staves: too few to trust, left out
+Rue1004b-Missa_Ave_Maria-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1004b-Missa_Ave_Maria-Gloria: only 0 of 3 staves in time with it: left out
+Rue1004d-Missa_Ave_Maria-Sanctus: 2 staves: too few to trust, left out
+Rue1005b-Missa_Ave_sanctissima_Maria-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1005b-Missa_Ave_sanctissima_Maria-Gloria: only 0 of 1 staves in time with it: left out
+Rue1005c-Missa_Ave_sanctissima_Maria-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1005c-Missa_Ave_sanctissima_Maria-Credo: only 0 of 4 staves in time with it: left out
+Rue1005d-Missa_Ave_sanctissima_Maria-Sanctus: 1 staves: too few to trust, left out
+Rue1005e-Missa_Ave_sanctissima_Maria-Agnus: 1 staves: too few to trust, left out
+Rue1006a-Missa_Conceptio_tua-Kyrie: 1 staves: too few to trust, left out
+Rue1006b-Missa_Conceptio_tua-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1006b-Missa_Conceptio_tua-Gloria: only 0 of 4 staves in time with it: left out
+Rue1006c-Missa_Conceptio_tua-Credo: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1006c-Missa_Conceptio_tua-Credo: only 0 of 3 staves in time with it: left out
+Rue1006d-Missa_Conceptio_tua-Sanctus: 11 staves; the source's values the edition's; at the edition's pitch
+Rue1006d-Missa_Conceptio_tua-Sanctus: only 1 of 11 staves in time with it: left out
+Rue1008b-Missa_De_beata_virgine-Gloria: 1 staves: too few to trust, left out
+Rue1008c-Missa_De_beata_virgine-Credo: 2 staves: too few to trust, left out
+Rue1008d-Missa_De_beata_virgine-Sanctus: 7 staves; the source's values the edition's; at the edition's pitch
+Rue1008d-Missa_De_beata_virgine-Sanctus: only 0 of 7 staves in time with it: left out
+Rue1009b-Missa_De_feria-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1009b-Missa_De_feria-Gloria: only 0 of 4 staves in time with it: left out
+Rue1009c-Missa_De_feria-Credo: 2 staves: too few to trust, left out
+Rue1009d-Missa_De_feria-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1009d-Missa_De_feria-Sanctus: only 0 of 3 staves in time with it: left out
+Rue1009e-Missa_De_feria-Agnus: 2 staves: too few to trust, left out
+Rue1011a-Missa_De_sancta_cruce-Kyrie: 1 staves: too few to trust, left out
+Rue1011b-Missa_De_sancta_cruce-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1011b-Missa_De_sancta_cruce-Gloria: only 0 of 3 staves in time with it: left out
+Rue1011c-Missa_De_sancta_cruce-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1011c-Missa_De_sancta_cruce-Credo: only 0 of 5 staves in time with it: left out
+Rue1011d-Missa_De_sancta_cruce-Sanctus: 1 staves: too few to trust, left out
+Rue1011e-Missa_De_sancta_cruce-Agnus: 1 staves: too few to trust, left out
+Rue1012b-Missa_De_Sancto_Antonio-Gloria: 1 staves: too few to trust, left out
+Rue1012d-Missa_De_Sancto_Antonio-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1012d-Missa_De_Sancto_Antonio-Sanctus: only 0 of 4 staves in time with it: left out
+Rue1012e-Missa_De_Sancto_Antonio-Agnus: 1 staves: too few to trust, left out
+Rue1013a-Missa_De_Sancto_Job-Kyrie: 2 staves: too few to trust, left out
+Rue1013b-Missa_De_Sancto_Job-Gloria: 2 staves: too few to trust, left out
+Rue1013c-Missa_De_Sancto_Job-Credo: 7 staves; the source's values the edition's; at the edition's pitch
+Rue1013c-Missa_De_Sancto_Job-Credo: only 1 of 6 staves in time with it: left out
+Rue1013d-Missa_De_Sancto_Job-Sanctus: 7 staves; the source's values the edition's; at the edition's pitch
+Rue1013d-Missa_De_Sancto_Job-Sanctus: only 0 of 7 staves in time with it: left out
+Rue1013e-Missa_De_Sancto_Job-Agnus: 2 staves: too few to trust, left out
+Rue1014c-Missa_de_septem_doloribus-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1014c-Missa_de_septem_doloribus-Credo: only 0 of 4 staves in time with it: left out
+Rue1014e-Missa_de_septem_doloribus-Agnus: 2 staves: too few to trust, left out
+Rue1015a-Missa_De_virginibus-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1015a-Missa_De_virginibus-Kyrie: only 0 of 3 staves in time with it: left out
+Rue1015b-Missa_De_virginibus-Gloria: 2 staves: too few to trust, left out
+Rue1015c-Missa_De_virginibus-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1015c-Missa_De_virginibus-Credo: only 0 of 4 staves in time with it: left out
+Rue1015d-Missa_De_virginibus-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1015d-Missa_De_virginibus-Sanctus: only 0 of 2 staves in time with it: left out
+Rue1015e-Missa_De_virginibus-Agnus: 2 staves: too few to trust, left out
+Rue1016a-Missa_Incessament-Kyrie: 1 staves: too few to trust, left out
+Rue1016c-Missa_Incessament-Credo: 8 staves; the source's values the edition's; at the edition's pitch
+Rue1016c-Missa_Incessament-Credo: only 0 of 8 staves in time with it: left out
+Rue1016d-Missa_Incessament-Sanctus: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1016d-Missa_Incessament-Sanctus: only 0 of 5 staves in time with it: left out
+Rue1016e-Missa_Incessament-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1016e-Missa_Incessament-Agnus: only 0 of 3 staves in time with it: left out
+Rue1017a-Missa_Inviolata-Kyrie: 1 staves: too few to trust, left out
+Rue1017b-Missa_Inviolata-Gloria: 2 staves: too few to trust, left out
+Rue1017c-Missa_Inviolata-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1017c-Missa_Inviolata-Credo: only 0 of 5 staves in time with it: left out
+Rue1017d-Missa_Inviolata-Sanctus: 2 staves: too few to trust, left out
+Rue1017e-Missa_Inviolata-Agnus: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1017e-Missa_Inviolata-Agnus: only 0 of 5 staves in time with it: left out
+Rue1018a-Missa_Ista_est_speciosa-Kyrie: 1 staves: too few to trust, left out
+Rue1018b-Missa_Ista_est_speciosa-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1018b-Missa_Ista_est_speciosa-Gloria: only 1 of 3 staves in time with it: left out
+Rue1018c-Missa_Ista_est_speciosa-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1018c-Missa_Ista_est_speciosa-Credo: only 0 of 4 staves in time with it: left out
+Rue1018d-Missa_Ista_est_speciosa-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1018d-Missa_Ista_est_speciosa-Sanctus: only 0 of 3 staves in time with it: left out
+Rue1020b-Missa_Nunca_fue_pena_mayor-Gloria: 2 staves: too few to trust, left out
+Rue1020c-Missa_Nunca_fue_pena_mayor-Credo: 2 staves: too few to trust, left out
+Rue1020d-Missa_Nunca_fue_pena_mayor-Sanctus: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1020d-Missa_Nunca_fue_pena_mayor-Sanctus: only 0 of 3 staves in time with it: left out
+Rue1020e-Missa_Nunca_fue_pena_mayor-Agnus: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1020e-Missa_Nunca_fue_pena_mayor-Agnus: only 2 of 3 staves in time with it: left out
+Rue1021a-Missa_O_gloriosa_domina-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1021a-Missa_O_gloriosa_domina-Kyrie: only 0 of 3 staves in time with it: left out
+Rue1021c-Missa_O_gloriosa_domina-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1021c-Missa_O_gloriosa_domina-Credo: only 0 of 5 staves in time with it: left out
+Rue1021e-Missa_O_gloriosa_domina-Agnus: 2 staves: too few to trust, left out
+Rue1022b-Missa_O_salutaris_hostia-Gloria: 1 staves: too few to trust, left out
+Rue1022c-Missa_O_salutaris_hostia-Credo: 1 staves: too few to trust, left out
+Rue1022d-Missa_O_salutaris_hostia-Sanctus: 1 staves: too few to trust, left out
+Rue1023a-Missa_Pascale-Kyrie: 2 staves: too few to trust, left out
+Rue1023b-Missa_Pascale-Gloria: 1 staves: too few to trust, left out
+Rue1023c-Missa_Pascale-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1023c-Missa_Pascale-Credo: only 0 of 5 staves in time with it: left out
+Rue1023d-Missa_Pascale-Sanctus: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1023d-Missa_Pascale-Sanctus: only 0 of 5 staves in time with it: left out
+Rue1023e-Missa_Pascale-Agnus: 2 staves: too few to trust, left out
+Rue1025b-Missa_Puer_natus_est_nobis-Gloria: 1 staves: too few to trust, left out
+Rue1025d-Missa_Puer_natus_est_nobis-Sanctus: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1025d-Missa_Puer_natus_est_nobis-Sanctus: only 0 of 4 staves in time with it: left out
+Rue1026e-Missa_Sancta_Dei_genitrix-Agnus: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1026e-Missa_Sancta_Dei_genitrix-Agnus: only 0 of 4 staves in time with it: left out
+Rue1028a-Missa_Sine_nomine_I-Kyrie: 2 staves: too few to trust, left out
+Rue1028c-Missa_Sine_nomine_I-Credo: 8 staves; the source's values the edition's; at the edition's pitch
+Rue1028c-Missa_Sine_nomine_I-Credo: only 1 of 8 staves in time with it: left out
+Rue1028d-Missa_Sine_nomine_I-Sanctus: 6 staves; the source's values the edition's; at the edition's pitch
+Rue1028d-Missa_Sine_nomine_I-Sanctus: only 0 of 6 staves in time with it: left out
+Rue1028e-Missa_Sine_nomine_I-Agnus: 1 staves: too few to trust, left out
+Rue1030c-Missa_Tandernaken-Credo: 6 staves; the source's values the edition's; at the edition's pitch
+Rue1030c-Missa_Tandernaken-Credo: only 1 of 6 staves in time with it: left out
+Rue1030d-Missa_Tandernaken-Sanctus: 1 staves: too few to trust, left out
+Rue1030e-Missa_Tandernaken-Agnus: 1 staves: too few to trust, left out
+Rue1031a-Missa_Tous_les_regretz-Kyrie: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1031a-Missa_Tous_les_regretz-Kyrie: only 0 of 3 staves in time with it: left out
+Rue1031b-Missa_Tous_les_regretz-Gloria: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1031b-Missa_Tous_les_regretz-Gloria: only 0 of 3 staves in time with it: left out
+Rue1031c-Missa_Tous_les_regretz-Credo: 2 staves: too few to trust, left out
+Rue1031d-Missa_Tous_les_regretz-Sanctus: 2 staves: too few to trust, left out
+Rue1032-Kyrie_In_festo_pasche: 3 staves; the source's values the edition's; at the edition's pitch
+Rue1032-Kyrie_In_festo_pasche: only 0 of 3 staves in time with it: left out
+Rue1033-Credo: 5 staves; the source's values the edition's; at the edition's pitch
+Rue1033-Credo: only 0 of 5 staves in time with it: left out
+Rue1034-Credo_Sex_vocum: 2 staves: too few to trust, left out
+Rue1037-Credo_Lamour_de_moy: 4 staves; the source's values the edition's; at the edition's pitch
+Rue1037-Credo_Lamour_de_moy: only 0 of 4 staves in time with it: left out
+Rue2001-Ave_regina_celorum: 2 staves: too few to trust, left out
+Rue2002-Considera_Israel: 3 staves; the source's values the edition's; at the edition's pitch
+Rue2002-Considera_Israel: only 0 of 3 staves in time with it: left out
+Rue2004-Delicta_iuventutis: 2 staves: too few to trust, left out
+Rue2006-Lauda_anima_mea_dominum: 2 staves: too few to trust, left out
+Rue2007-Laudate_dominum: 2 staves: too few to trust, left out
+Rue2009-Magnificat_Secundi_toni: 7 staves; the source's values the edition's; at the edition's pitch
+Rue2009-Magnificat_Secundi_toni: only 1 of 7 staves in time with it: left out
+Rue2010-Magnificat_Quarti_toni: 3 staves; the source's values the edition's; at the edition's pitch
+Rue2010-Magnificat_Quarti_toni: only 0 of 3 staves in time with it: left out
+Rue2014-Magnificat_Octavi_toni: 1 staves: too few to trust, left out
+Rue2017-Pater_de_celis_deus: 2 staves: too few to trust, left out
+Rue2018-Quis_dabit_pacem: 1 staves: too few to trust, left out
+Rue2021-Salve_regina_I: 1 staves: too few to trust, left out
+Rue2022-Salve_regina_II: 3 staves; the source's values the edition's; at the edition's pitch
+Rue2022-Salve_regina_II: only 0 of 3 staves in time with it: left out
+Rue2023-Salve_regina_III: 1 staves: too few to trust, left out
+Rue2026-Salve_regina_VI: 3 staves; the source's values the edition's; at the edition's pitch
+Rue2026-Salve_regina_VI: only 0 of 3 staves in time with it: left out
+Rue3002-Autant_en_emporte_le_vent: 1 staves: too few to trust, left out
+Rue3003-Ce_nest_pas_jeu: 1 staves: too few to trust, left out
+Rue3006-De_loeil_de_la_fille_du_roy: 3 staves; the source's values the edition's; at the edition's pitch
+Rue3006-De_loeil_de_la_fille_du_roy: only 1 of 3 staves in time with it: left out
+Rue3012-Il_viendra_le_jour_desire: 1 staves: too few to trust, left out
+Rue3015-Mijn_hert_altijt_heeft_verlanghen: 16 staves; the source's values the edition's; at the edition's pitch
+Rue3019-Pourquoy_tant: 18 staves; the source's values the edition's; at the edition's pitch
+Rue3020-Pour_ung_jamais: 2 staves: too few to trust, left out
+Rue3022-Tous_les_regretz: 2 staves: too few to trust, left out
+Rue3023-Tous_nobles_coeurs: 1 staves: too few to trust, left out
+Rue3024-Trop_plus_secret: 1 staves: too few to trust, left out
+Tin1001a-Missa_Lhomme_arme-Kyrie: 1 staves: too few to trust, left out
+Tin1001b-Missa_Lhomme_arme-Gloria: 2 staves: too few to trust, left out
+Tin1001c-Missa_Lhomme_arme-Credo: 6 staves; the source's values the edition's; at the edition's pitch
+Tin1001c-Missa_Lhomme_arme-Credo: only 0 of 6 staves in time with it: left out
+Tin1002a-Missa_Sine_nomine_I-Kyrie: 2 staves: too few to trust, left out
+Tin1002b-Missa_Sine_nomine_I-Gloria: 4 staves; the source's values the edition's; at the edition's pitch
+Tin1002b-Missa_Sine_nomine_I-Gloria: only 0 of 2 staves in time with it: left out
+Tin1002c-Missa_Sine_nomine_I-Credo: 4 staves; the source's values the edition's; at the edition's pitch
+Tin1002c-Missa_Sine_nomine_I-Credo: only 0 of 4 staves in time with it: left out
+Tin1002e-Missa_Sine_nomine_I-Agnus: 1 staves: too few to trust, left out
+Tin2002-Fecit_potentiam: 2 staves: too few to trust, left out
+Tin2003-Lamentationes_Jeremie: 2 staves: too few to trust, left out
+Tin3002-Comme_femme: 29 staves; the source's values the edition's; at the edition's pitch
+Tin3002-Comme_femme: only 1 of 26 staves in time with it: left out
+Tin3006-Le_souvenir_I: 2 staves: too few to trust, left out
+Tin3007-Le_souvenir_II: 1 staves: too few to trust, left out
+Tin3010-Vostre_regart: 1 staves: too few to trust, left out
+455 staves labelled, of 2788 found in the editions, on 698 pages -> training/data/petrucci6c
+
+$ recognizer.py train --data training/data/mens,training/data/mensjrp,training/data/mens5,training/data/mensidem --real training/data/capitan,training/data/seils2,training/data/petrucci4,training/data/petrucci6,training/data/petrucci6c --real-labels labels.jsonl --resume training/data/m0095/best.pt --grow-vocab --width 192 --epochs 6 --lr 3e-4 --batch 32 --out training/data/m0097
+99245 staves to learn from (3992 real, each 3 times), 2731 synthetic and 467 real to test on; 0 left out for tokens the model hasn't; 444 tokens; 1,463,909 weights; on privateuseone:0
+D:\ChantGPT\changpt-repo\venv\Lib\site-packages\torch\optim\adamw.py:380: UserWarning: The operator 'aten::lerp.Scalar_out' is not currently supported on the DML backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at C:\__w\1\s\pytorch-directml-plugin\torch_directml\csrc\dml\dml_cpu_fallback.cpp:17.)
+  exp_avg.lerp_(grad, 1 - beta1)
+epoch 1 batch 0: loss 0.196 (2 s)
+epoch 1 batch 100: loss 0.227 (17 s)
+epoch 1 batch 200: loss 0.218 (32 s)
+epoch 1 batch 300: loss 0.204 (46 s)
+epoch 1 batch 400: loss 0.201 (61 s)
+epoch 1 batch 500: loss 0.201 (75 s)
+epoch 1 batch 600: loss 0.201 (90 s)
+epoch 1 batch 700: loss 0.202 (105 s)
+epoch 1 batch 800: loss 0.200 (119 s)
+epoch 1 batch 900: loss 0.198 (133 s)
+epoch 1 batch 1000: loss 0.197 (147 s)
+epoch 1 batch 1100: loss 0.197 (162 s)
+epoch 1 batch 1200: loss 0.194 (177 s)
+epoch 1 batch 1300: loss 0.192 (191 s)
+epoch 1 batch 1400: loss 0.191 (206 s)
+epoch 1 batch 1500: loss 0.190 (220 s)
+epoch 1 batch 1600: loss 0.191 (234 s)
+epoch 1 batch 1700: loss 0.191 (249 s)
+epoch 1 batch 1800: loss 0.190 (264 s)
+epoch 1 batch 1900: loss 0.189 (279 s)
+epoch 1 batch 2000: loss 0.189 (294 s)
+epoch 1 batch 2100: loss 0.188 (308 s)
+epoch 1 batch 2200: loss 0.188 (323 s)
+epoch 1 batch 2300: loss 0.186 (337 s)
+epoch 1 batch 2400: loss 0.186 (352 s)
+epoch 1 batch 2500: loss 0.186 (367 s)
+epoch 1 batch 2600: loss 0.185 (382 s)
+epoch 1 batch 2700: loss 0.184 (397 s)
+epoch 1 batch 2800: loss 0.184 (412 s)
+epoch 1 batch 2900: loss 0.184 (426 s)
+epoch 1 batch 3000: loss 0.184 (441 s)
+epoch 1 batch 3100: loss 0.183 (456 s)
+epoch 1: loss 0.183; synthetic test staves: token errors 1.37%, note errors 1.54%; real: token errors 14.87%, note errors 14.76% (457 s)
+epoch 2 batch 0: loss 0.066 (457 s)
+epoch 2 batch 100: loss 0.184 (470 s)
+epoch 2 batch 200: loss 0.174 (484 s)
+epoch 2 batch 300: loss 0.172 (497 s)
+epoch 2 batch 400: loss 0.173 (511 s)
+epoch 2 batch 500: loss 0.173 (524 s)
+epoch 2 batch 600: loss 0.174 (537 s)
+epoch 2 batch 700: loss 0.175 (550 s)
+epoch 2 batch 800: loss 0.175 (564 s)
+epoch 2 batch 900: loss 0.176 (577 s)
+epoch 2 batch 1000: loss 0.176 (590 s)
+epoch 2 batch 1100: loss 0.177 (603 s)
+epoch 2 batch 1200: loss 0.177 (617 s)
+epoch 2 batch 1300: loss 0.175 (630 s)
+epoch 2 batch 1400: loss 0.175 (644 s)
+epoch 2 batch 1500: loss 0.176 (657 s)
