@@ -229,6 +229,19 @@ def right_python():
     say(f'(warning: {missing}, and no venv found: start the worker with the venv\'s Python)')
 
 
+def unstick(jobs, err):
+    """A pull of the jobs that failed for a stale copy of a queued job (an untracked queue/*.json the branch now has),
+    or a rebase left half done: the rebase given up, those copies taken away (the branch has them), and pulled again.
+    Nothing else is touched (results not yet pushed are kept)."""
+    git(jobs, 'rebase', '--abort', check=False, quiet=True)
+    stale = re.findall(r'^\s+(queue/[\w.-]+\.json)\s*$', err, re.M)
+    for f in stale:
+        p = os.path.join(jobs, *f.split('/'))
+        if os.path.exists(p): os.remove(p); say(f'(took away a stale copy of {f}: the branch has it)')
+    try: git(jobs, 'pull', '--rebase', '--quiet')
+    except RuntimeError as e: say(f'(still could not pull the jobs: {e})')
+
+
 def main():
     right_python()
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -248,6 +261,7 @@ def main():
             git(o.jobs, 'pull', '--rebase', '--quiet')
         except RuntimeError as e:
             say(f'(could not pull the jobs: {e})')
+            unstick(o.jobs, str(e))
         for path in sorted(glob.glob(os.path.join(o.jobs, 'queue', '*.json'))):
             try:
                 job = json.load(open(path, encoding='utf-8'))
